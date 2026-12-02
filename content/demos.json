@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "caption": {
+      "en": "A full week's study plan in 30 seconds",
+      "as": "৩০ ছেকেণ্ডত এসপ্তাহৰ অধ্যয়ন পৰিকল্পনা"
+    },
+    "embedUrl": "[DEMO_VIDEO_URL_1]",
+    "thumbnail": "/images/demo-placeholder.svg",
+    "platform": "instagram"
+  },
+  {
+    "id": "2",
+    "caption": {
+      "en": "A leave email to your boss, in 10 seconds",
+      "as": "১০ ছেকেণ্ডত বছৰলৈ leave ইমেইল"
+    },
+    "embedUrl": "[DEMO_VIDEO_URL_2]",
+    "thumbnail": "/images/demo-placeholder.svg",
+    "platform": "instagram"
+  },
+  {
+    "id": "3",
+    "caption": {
+      "en": "A messy Excel sheet cleaned with one prompt",
+      "as": "এটা promptত গোলমাল Excel মেল"
+    },
+    "embedUrl": "[DEMO_VIDEO_URL_3]",
+    "thumbnail": "/images/demo-placeholder.svg",
+    "platform": "youtube"
+  },
+  {
+    "id": "4",
+    "caption": {
+      "en": "A school chapter turned into a quiz",
+      "as": "আধ্যায়খন কুইজলৈ"
+    },
+    "embedUrl": "[DEMO_VIDEO_URL_4]",
+    "thumbnail": "/images/demo-placeholder.svg",
+    "platform": "instagram"
+  },
+  {
+    "id": "5",
+    "caption": {
+      "en": "Is this video real? How to check for deepfakes",
+      "as": "ভিডিঅ'টো প্ৰকৃতনে? deepfake পৰীক্ষা"
+    },
+    "embedUrl": "[DEMO_VIDEO_URL_5]",
+    "thumbnail": "/images/demo-placeholder.svg",
+    "platform": "youtube"
+  },
+  {
+    "id": "6",
+    "caption": {
+      "en": "A presentation made from one paragraph",
+      "as": "এটা paragraph থেকে presentation"
+    },
+    "embedUrl": "[DEMO_VIDEO_URL_6]",
+    "thumbnail": "/images/demo-placeholder.svg",
+    "platform": "instagram"
+  }
+]

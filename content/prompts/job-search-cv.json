@@ -1,0 +1,18 @@
+{
+  "category": "job-search-cv",
+  "intro": {
+    "en": "Match your experience to job ads and draft CV bullet points.",
+    "as": "Job adৰ সৈতে experience মিলাওক আৰু CV bullet point লিখক।"
+  },
+  "prompts": [
+    {
+      "id": "job-1",
+      "label": { "en": "Job search", "as": "Job search" },
+      "text": "Here is a job description: [paste]. List the 5 skills it wants most and write 3 CV bullet points for me based on: [your experience].",
+      "safetyNote": {
+        "en": "Never paste OTPs, passwords, Aadhaar or bank numbers into any AI tool.",
+        "as": "কোনো AIত OTP, password, Aadhaar বা bank নম্বৰ কেতিয়াও paste নকৰিব।"
+      }
+    }
+  ]
+}

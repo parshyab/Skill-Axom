@@ -1,0 +1,18 @@
+{
+  "category": "daily-life",
+  "intro": {
+    "en": "Understand letters, forms, and everyday documents in simple Assamese.",
+    "as": "চিঠি, ফর্ম আৰু দৈনন্দিন কাগজ সহজ অসমীয়াত বুজক।"
+  },
+  "prompts": [
+    {
+      "id": "daily-1",
+      "label": { "en": "Daily life", "as": "Daily life" },
+      "text": "Explain this letter/form in simple Assamese and tell me what I need to do next: [paste or upload photo]",
+      "safetyNote": {
+        "en": "Never paste OTPs, passwords, Aadhaar or bank numbers into any AI tool.",
+        "as": "কোনো AIত OTP, password, Aadhaar বা bank নম্বৰ কেতিয়াও paste নকৰিব।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "bestFor": {
+      "en": "Everyday questions, writing, explaining in Assamese",
+      "as": "দৈনন্দিন প্ৰশ্ন, লিখন, অসমীয়াত বুজোৱা"
+    },
+    "freeToStart": true,
+    "setupGuide": { "en": "TODO: Add setup guide", "as": "TODO: Add setup guide" },
+    "starterPrompts": { "en": ["TODO"], "as": ["TODO"] },
+    "safetyNote": {
+      "en": "Do not share passwords or personal ID numbers.",
+      "as": "Password বা ID নম্বৰ শ্বেয়াৰ নকৰিব।"
+    }
+  },
+  {
+    "slug": "gemini",
+    "name": "Gemini",
+    "bestFor": {
+      "en": "Phone tasks, photos, Google apps",
+      "as": "Phone কাম, ফটো, Google apps"
+    },
+    "freeToStart": true,
+    "setupGuide": { "en": "TODO: Add setup guide", "as": "TODO: Add setup guide" },
+    "starterPrompts": { "en": ["TODO"], "as": ["TODO"] },
+    "safetyNote": {
+      "en": "Do not share passwords or personal ID numbers.",
+      "as": "Password বা ID নম্বৰ শ্বেয়াৰ নকৰিব।"
+    }
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "bestFor": {
+      "en": "Long documents, careful writing, reports",
+      "as": "দীঘল document, সতর্ক লিখন, report"
+    },
+    "freeToStart": true,
+    "setupGuide": { "en": "TODO: Add setup guide", "as": "TODO: Add setup guide" },
+    "starterPrompts": { "en": ["TODO"], "as": ["TODO"] },
+    "safetyNote": {
+      "en": "Do not share passwords or personal ID numbers.",
+      "as": "Password বা ID নম্বৰ শ্বেয়াৰ নকৰিব।"
+    }
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "bestFor": {
+      "en": "Research with sources",
+      "as": "উৎসৰ সৈতে গৱেষণা"
+    },
+    "freeToStart": true,
+    "setupGuide": { "en": "TODO: Add setup guide", "as": "TODO: Add setup guide" },
+    "starterPrompts": { "en": ["TODO"], "as": ["TODO"] },
+    "safetyNote": {
+      "en": "Do not share passwords or personal ID numbers.",
+      "as": "Password বা ID নম্বৰ শ্বেয়াৰ নকৰিব।"
+    }
+  },
+  {
+    "slug": "notebooklm",
+    "name": "NotebookLM",
+    "bestFor": {
+      "en": "Turning PDFs and notes into summaries, quizzes and podcasts",
+      "as": "PDF আৰু notes থেকে summary, quiz, podcast"
+    },
+    "freeToStart": true,
+    "setupGuide": { "en": "TODO: Add setup guide", "as": "TODO: Add setup guide" },
+    "starterPrompts": { "en": ["TODO"], "as": ["TODO"] },
+    "safetyNote": {
+      "en": "Do not share passwords or personal ID numbers.",
+      "as": "Password বা ID নম্বৰ শ্বেয়াৰ নকৰিব।"
+    }
+  },
+  {
+    "slug": "canva",
+    "name": "Canva",
+    "bestFor": {
+      "en": "Posters, slides and social posts",
+      "as": "Poster, slide, social post"
+    },
+    "freeToStart": true,
+    "setupGuide": { "en": "TODO: Add setup guide", "as": "TODO: Add setup guide" },
+    "starterPrompts": { "en": ["TODO"], "as": ["TODO"] },
+    "safetyNote": {
+      "en": "Do not share passwords or personal ID numbers.",
+      "as": "Password বা ID নম্বৰ শ্বেয়াৰ নকৰিব।"
+    }
+  },
+  {
+    "slug": "gamma",
+    "name": "Gamma",
+    "bestFor": {
+      "en": "Presentations from a paragraph",
+      "as": "এটা paragraph থেকে presentation"
+    },
+    "freeToStart": true,
+    "setupGuide": { "en": "TODO: Add setup guide", "as": "TODO: Add setup guide" },
+    "starterPrompts": { "en": ["TODO"], "as": ["TODO"] },
+    "safetyNote": {
+      "en": "Do not share passwords or personal ID numbers.",
+      "as": "Password বা ID নম্বৰ শ্বেয়াৰ নকৰিব।"
+    }
+  }
+]

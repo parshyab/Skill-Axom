@@ -1,0 +1,18 @@
+{
+  "category": "study-exams",
+  "intro": {
+    "en": "Prompts to understand tough lessons, revise faster, and check what you learned—paste into ChatGPT or Gemini and fill in the brackets.",
+    "as": "কঠিন পাঠ সহজে বুজিব, দ্ৰুত পুনৰীক্ষণ আৰু নিজকে পৰীক্ষা কৰিবলৈ prompts। ChatGPT বা Geminiত paste কৰি bracket ভৰাওক।"
+  },
+  "prompts": [
+    {
+      "id": "study-1",
+      "label": { "en": "Study", "as": "পঢ়া" },
+      "text": "Explain [topic] from class [x] in simple Assamese with one everyday example from Assam. Then ask me 3 questions to check I understood.",
+      "safetyNote": {
+        "en": "Never paste OTPs, passwords, Aadhaar or bank numbers into any AI tool.",
+        "as": "কোনো AIত OTP, password, Aadhaar বা bank নম্বৰ কেতিয়াও paste নকৰিব।"
+      }
+    }
+  ]
+}

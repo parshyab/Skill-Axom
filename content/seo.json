@@ -1,0 +1,140 @@
+{
+  "home": {
+    "en": {
+      "title": "Skill Axom – Learn AI in Assamese from Zero",
+      "description": "Simple AI lessons, free prompts and live classes in Assamese for students and working professionals in the Northeast. No coding needed."
+    },
+    "as": {
+      "title": "Skill Axom – অসমীয়াত শূন্যৰ পৰা AI শিকক",
+      "description": "উত্তৰ-পূব ভাৰতৰ ছাত্ৰ-ছাত্ৰী আৰু কৰ্মক্ষেত্ৰত থকালৈ সহজ অসমীয়া AI পাঠ, মুক্ত prompts আৰু লাইভ ক্লাছ। কোডিং নালাগে।"
+    }
+  },
+  "start": {
+    "en": {
+      "title": "Start Learning AI in Assamese – Skill Axom",
+      "description": "New to AI? Pick student or professional and get your first three steps this week, in Assamese."
+    },
+    "as": {
+      "title": "অসমীয়াত AI শিকিবলৈ আৰম্ভ কৰক – Skill Axom",
+      "description": "AIত নতুন? ছাত্ৰ বা কৰ্মচাৰী পথ বাছক আৰু এই সপ্তাহত প্ৰথম তিনিটা পদক্ষেপ পাওক।"
+    }
+  },
+  "courses": {
+    "en": {
+      "title": "AI Courses in Assamese, Live Online – Skill Axom",
+      "description": "Live AI classes in Assamese: AI Basics for beginners and AI at Work for professionals. Learn on your phone."
+    },
+    "as": {
+      "title": "অসমীয়া লাইভ AI কোৰ্ছ – Skill Axom",
+      "description": "অসমীয়াত লাইভ AI ক্লাছ: AI Basics আৰু AI at Work। ফোনতেই শিকিব পাৰিব।"
+    }
+  },
+  "prompts": {
+    "en": {
+      "title": "Free ChatGPT Prompts in Assamese & English",
+      "description": "Copy-paste ChatGPT prompts for study, office emails, Excel, job search and daily life. Free, tested, beginner-friendly."
+    },
+    "as": {
+      "title": "মুক্ত ChatGPT Prompts অসমীয়া আৰু ইংৰাজীত – Skill Axom",
+      "description": "পঢ়া, অফিছ ইমেইল, Excel, চাকৰি আৰু দৈনন্দিন কামৰ বাবে copy-paste prompts। মুক্ত, সহজ।"
+    }
+  },
+  "tools": {
+    "en": {
+      "title": "Best Free AI Tools for Beginners – Skill Axom",
+      "description": "Which AI tool for which job: ChatGPT, Gemini, Claude, Perplexity, NotebookLM and more, explained simply in Assamese."
+    },
+    "as": {
+      "title": "নতুনকৈ আৰম্ভকাৰীৰ বাবে মুক্ত AI সঁজুলি – Skill Axom",
+      "description": "কোন কামত কোন AI: ChatGPT, Gemini, Claude, Perplexity, NotebookLM আদি সহজে বুজাও।"
+    }
+  },
+  "demos": {
+    "en": {
+      "title": "AI Demos: See AI Do Real Tasks – Skill Axom",
+      "description": "One-minute videos of AI writing emails, making quizzes and cleaning Excel sheets, explained in Assamese."
+    },
+    "as": {
+      "title": "AI ডেমো: প্ৰকৃত কাম কৰা দেখক – Skill Axom",
+      "description": "AI-এ ইমেইল লিখা, কুইজ বনোৱা, Excel মেলৰ এক মিনিটৰ ভিডিঅ'।"
+    }
+  },
+  "downloads": {
+    "en": {
+      "title": "Free AI Guides & Prompt Packs (PDF) – Skill Axom",
+      "description": "Download free AI starter guides, student prompt cards, office prompt packs and an AI safety checklist."
+    },
+    "as": {
+      "title": "মুক্ত AI গাইড আৰু Prompt Pack (PDF) – Skill Axom",
+      "description": "AI starter guide, ছাত্ৰ prompt cards, office pack আৰু safety checklist মুক্ত ডাউনলোড।"
+    }
+  },
+  "news": {
+    "en": {
+      "title": "AI News in Assamese, Made Simple – Skill Axom",
+      "description": "Weekly AI updates explained in simple Assamese, and what each one means for students and working people."
+    },
+    "as": {
+      "title": "সহজ অসমীয়াত AI খবৰ – Skill Axom",
+      "description": "সাপ্তাহিক AI আপডেট আৰু ইয়াৰ অৰ্থ ছাত্ৰ-কৰ্মচাৰীৰ বাবে।"
+    }
+  },
+  "about": {
+    "en": {
+      "title": "About Skill Axom – AI for the Northeast",
+      "description": "Why we teach AI in Assamese, and the team behind Skill Axom, founded by Parshya Bora."
+    },
+    "as": {
+      "title": "Skill Axom সম্পর্কে – উত্তৰ-পূবৰ বাবে AI",
+      "description": "আমি অসমীয়াত কিয় AI শিকাওঁ, আৰু প্ৰতিষ্ঠাতা Parshya Bora আৰু দলটো।"
+    }
+  },
+  "faq": {
+    "en": {
+      "title": "AI for Beginners: Common Questions – Skill Axom",
+      "description": "Can I learn AI without a computer background? Is ChatGPT free? Answers to beginners' most common questions."
+    },
+    "as": {
+      "title": "AI প্ৰশ্নৰ উত্তৰ – Skill Axom",
+      "description": "কম্পিউটাৰ নাজানোকেই AI শিকিব পাৰিনে? ChatGPT মুক্তনে? সঘনাই সোধা প্ৰশ্ন।"
+    }
+  },
+  "contact": {
+    "en": {
+      "title": "Contact Skill Axom – Courses & Workshops",
+      "description": "Reach us on WhatsApp or email about courses, or book an AI workshop for your school or office."
+    },
+    "as": {
+      "title": "যোগাযোগ – Skill Axom",
+      "description": "কোৰ্ছ বা ৱর্কশ্বপৰ বাবে WhatsApp বা ইমেইল কৰক।"
+    }
+  },
+  "careers": {
+    "en": {
+      "title": "Careers at Skill Axom",
+      "description": "Join us to teach AI in Assamese and other languages of the Northeast."
+    },
+    "as": {
+      "title": "কেৰিয়াৰ – Skill Axom",
+      "description": "অসমীয়া আৰু উত্তৰ-পূবৰ আন ভাষাত AI শিকাবলৈ আমাৰ সৈতে যোগ দিয়ক।"
+    }
+  },
+  "press": {
+    "en": {
+      "title": "Press – Skill Axom",
+      "description": "Press kit and boilerplate for Skill Axom, the AI-learning brand for Northeast India."
+    },
+    "as": {
+      "title": "প্ৰেছ – Skill Axom",
+      "description": "Press kit আৰু boilerplate Skill Axomৰ বাবে।"
+    }
+  },
+  "privacy": {
+    "en": { "title": "Privacy Policy – Skill Axom", "description": "Draft privacy policy for Skill Axom." },
+    "as": { "title": "গোপনীয়তা নীতি – Skill Axom", "description": "Skill Axom গোপনীয়তা নীতি (খচৰা)।" }
+  },
+  "terms": {
+    "en": { "title": "Terms – Skill Axom", "description": "Draft terms for Skill Axom." },
+    "as": { "title": "চৰ্তাৱলী – Skill Axom", "description": "Skill Axom চৰ্তাৱলী (খচৰা)।" }
+  }
+}
