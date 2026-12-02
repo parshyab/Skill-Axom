@@ -23,6 +23,7 @@ import {
   easeInOut,
   lerp,
 } from "@/lib/hero-story/canvas";
+import { HeroStoryStepRail } from "@/components/hero-story/HeroStoryStepRail";
 
 type HeroStoryProps = {
   startHref: string;
@@ -282,6 +283,12 @@ function HeroStoryOverlay({
 
   return (
     <div className="pointer-events-none absolute inset-0 z-10 flex flex-col justify-end p-4 pb-6 md:p-8 md:pb-10">
+      <HeroStoryStepRail
+        className="pointer-events-auto absolute left-2 top-4 z-30 md:left-4 md:top-6"
+        activeIndex={shotIndex}
+        onSelect={onSelectShot}
+      />
+
       <CardsLayer
         shot={shot}
         shotLocalMs={shotLocalMs}
@@ -293,23 +300,6 @@ function HeroStoryOverlay({
         className={`pointer-events-auto relative z-20 max-w-2xl ${mobile ? "flex flex-col gap-3" : ""}`}
         style={{ opacity: headlineOpacity }}
       >
-        <div className={`flex flex-wrap items-center gap-2 ${mobile ? "order-1" : "mb-4"}`}>
-          {HERO_SHOTS.map((s, i) => (
-            <button
-              key={s.id}
-              type="button"
-              onClick={() => onSelectShot(i)}
-              className={`rounded-full px-3 py-1.5 text-xs transition-colors ${
-                i === shotIndex
-                  ? "border border-white/20 bg-white/16 text-white backdrop-blur-md"
-                  : "text-white/35 hover:text-white/60"
-              }`}
-            >
-              {i === shotIndex ? s.stepLabel : String(s.id).padStart(2, "0")}
-            </button>
-          ))}
-        </div>
-
         <h2
           className="font-[family-name:var(--font-poppins)] text-[clamp(2rem,6vw,4.6rem)] font-light leading-[1.05] tracking-tight text-white"
           style={{ fontFamily: "var(--font-poppins), sans-serif" }}
