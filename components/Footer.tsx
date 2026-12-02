@@ -65,7 +65,14 @@ export async function Footer({ locale }: { locale: Locale }) {
                 <Share2 className="h-4 w-4" />
               </a>
             ) : (
-              <span>Instagram @skillaxom</span>
+              <a
+                href={site.social.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-rice/80 hover:text-rice"
+              >
+                Instagram {site.social.instagramHandle}
+              </a>
             )}
             {site.social.youtube ? (
               <a href={site.social.youtube} aria-label="YouTube" className="text-rice/80">

@@ -1,0 +1,119 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+
+const phrases = [
+  {
+    id: "as",
+    label: "Assamese",
+    line1: "শিক্ষক, অসমীয়াত।",
+    line2: "শূন্যৰ পৰা।",
+    fontClass: "hero-lang-as",
+  },
+  {
+    id: "hi",
+    label: "Hindi",
+    line1: "शिक्षक, हिंदी में।",
+    line2: "शून्य से।",
+    fontClass: "hero-lang-hi",
+  },
+  {
+    id: "mni",
+    label: "Manipuri",
+    line1: "ওজা, মনিপুরিদা।",
+    line2: "শুম্নদগী।",
+    fontClass: "hero-lang-mni",
+  },
+  {
+    id: "ta",
+    label: "Tamil",
+    line1: "ஆசிரியர், தமிழில்.",
+    line2: "ஆரம்பத்திலிருந்து.",
+    fontClass: "hero-lang-ta",
+  },
+  {
+    id: "gr",
+    label: "Garo",
+    line1: "Skigipa, A·chikkuo.",
+    line2: "A·bachengachi.",
+    fontClass: "hero-lang-gr",
+  },
+  {
+    id: "bn",
+    label: "Bengali",
+    line1: "শিক্ষক, বাংলায়।",
+    line2: "শূন্য থেকে।",
+    fontClass: "hero-lang-as",
+  },
+] as const;
+
+const ROTATE_MS = 3800;
+const ease = [0.22, 1, 0.36, 1] as const;
+
+export function HeroRotatingHeadline() {
+  const [index, setIndex] = useState(0);
+  const reduce = useReducedMotion();
+  const current = phrases[index];
+
+  useEffect(() => {
+    if (reduce) return;
+    const timer = setInterval(() => {
+      setIndex((i) => (i + 1) % phrases.length);
+    }, ROTATE_MS);
+    return () => clearInterval(timer);
+  }, [reduce]);
+
+  return (
+    <div className="mx-auto max-w-4xl">
+      <h1 className="hero-glow font-display text-[2.5rem] font-normal leading-[1.12] tracking-[-0.04em] text-rice sm:text-5xl md:text-6xl lg:text-[4.25rem]">
+        <span className="flex flex-col items-center gap-2 sm:gap-3" aria-live="polite">
+          <span className="flex flex-wrap items-baseline justify-center gap-x-2 gap-y-1">
+            <span className="shrink-0">AI</span>
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.span
+                key={`${current.id}-l1`}
+                initial={reduce ? false : { opacity: 0, y: 14, filter: "blur(6px)" }}
+                animate={reduce ? undefined : { opacity: 1, y: 0, filter: "blur(0px)" }}
+                exit={reduce ? undefined : { opacity: 0, y: -12, filter: "blur(4px)" }}
+                transition={{ duration: 0.5, ease }}
+                className={`hero-headline-highlight ${current.fontClass}`}
+                lang={current.id}
+              >
+                {current.line1}
+              </motion.span>
+            </AnimatePresence>
+          </span>
+          <AnimatePresence mode="wait" initial={false}>
+            <motion.span
+              key={`${current.id}-l2`}
+              initial={reduce ? false : { opacity: 0, y: 16, filter: "blur(6px)" }}
+              animate={reduce ? undefined : { opacity: 1, y: 0, filter: "blur(0px)" }}
+              exit={reduce ? undefined : { opacity: 0, y: -10, filter: "blur(4px)" }}
+              transition={{ duration: 0.5, ease, delay: 0.05 }}
+              className={`hero-headline-highlight ${current.fontClass}`}
+              lang={current.id}
+            >
+              {current.line2}
+            </motion.span>
+          </AnimatePresence>
+        </span>
+      </h1>
+      <p className="mt-4 text-xs tracking-wide text-ink/60 md:text-[13px]">
+        <AnimatePresence mode="wait" initial={false}>
+          <motion.span
+            key={current.id}
+            initial={reduce ? false : { opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={reduce ? undefined : { opacity: 0 }}
+            transition={{ duration: 0.35 }}
+            className="inline-block text-rice/80"
+          >
+            {current.label}
+          </motion.span>
+        </AnimatePresence>
+        <span className="text-ink/40"> · AI teacher, in your language · from zero</span>
+      </p>
+    </div>
+  );
+}

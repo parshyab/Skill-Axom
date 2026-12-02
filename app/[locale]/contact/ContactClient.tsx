@@ -29,7 +29,17 @@ export function ContactClient({ locale }: { locale: Locale }) {
             {site.contactEmail}
           </a>
         </li>
-        <li>Instagram: @skillaxom</li>
+        <li>
+          Instagram:{" "}
+          <a
+            href={site.social.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-tea underline"
+          >
+            {site.social.instagramHandle}
+          </a>
+        </li>
         <li>
           YouTube / Facebook:{" "}
           {site.social.youtube && site.social.facebook
