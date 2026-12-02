@@ -57,7 +57,7 @@ Edit `content/plans.json` only. UI and JSON-LD read from there.
 Copy `.env.example` to **`.env.local`** for local dev (gitignored). Required for production:
 
 - `NEXT_PUBLIC_SITE_URL` — `https://skillaxom.in`
-- `WHATSAPP_NUMBER` — digits only, no `+`
+- `NEXT_PUBLIC_WHATSAPP_NUMBER` — digits only, no `+` (required for client links; `WHATSAPP_NUMBER` is optional alias)
 - `LEAD_WEBHOOK_URL` — inbound webhook URL for leads (see below)
 - `RZP_LINK_*` — Razorpay Payment Links (falls back to lead form if empty)
 - Social URLs, `NEXT_PUBLIC_GA_ID` (optional)
