@@ -1,5 +1,4 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import Link from "next/link";
 import { Hero } from "@/components/Hero";
 import { HeroStoryVideo } from "@/components/hero-story/HeroStoryVideo";
 import { PromptCard } from "@/components/PromptCard";
@@ -56,14 +55,6 @@ export default async function HomePage({
       />
 
       <HeroStoryVideo />
-
-      <Reveal>
-        <section className="border-b border-border py-4 text-center">
-          <Link href={`/${locale}/start`} className="text-[13px] text-rice/70 hover:text-rice">
-            New here? Take your first AI step in 10 minutes → Start here
-          </Link>
-        </section>
-      </Reveal>
 
       <StatRow />
 
