@@ -153,6 +153,7 @@
     object-fit: cover;
     object-position: center;
     background: #07080b;
+    display: block;
   }
 
   .hero-step-rail {
