@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getNewsPosts, getPromptCategories } from "@/lib/content";
+import { getLocations, getNewsPosts, getPromptCategories } from "@/lib/content";
 import { site } from "@/lib/site";
 
 const staticPaths = [
@@ -18,6 +18,7 @@ const staticPaths = [
   "/press",
   "/privacy",
   "/terms",
+  "/locations",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -46,6 +47,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
           lastModified: new Date(post.date),
         });
       }
+    }
+    for (const loc of getLocations()) {
+      entries.push({
+        url: `${site.url}/${locale}/locations/${loc.slug}`,
+        lastModified: new Date(),
+        changeFrequency: "monthly",
+        priority: 0.65,
+      });
     }
   }
 

@@ -9,6 +9,7 @@ import demos from "@/content/demos.json";
 import downloads from "@/content/downloads.json";
 import faqs from "@/content/faqs.json";
 import seo from "@/content/seo.json";
+import locations from "@/content/locations.json";
 import type { LocalizedString } from "./content-types";
 
 const promptDir = path.join(process.cwd(), "content/prompts");
@@ -31,6 +32,14 @@ export function getDownloads() {
 
 export function getFaqs() {
   return faqs;
+}
+
+export function getLocations() {
+  return locations;
+}
+
+export function getLocation(slug: string) {
+  return locations.find((l) => l.slug === slug) ?? null;
 }
 
 export function getSeo(page: keyof typeof seo) {

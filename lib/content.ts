@@ -6,6 +6,8 @@ export {
   getDemos,
   getDownloads,
   getFaqs,
+  getLocations,
+  getLocation,
   getSeo,
   getPromptCategories,
   getPromptCategory,
