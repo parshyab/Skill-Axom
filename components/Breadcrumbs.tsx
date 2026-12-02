@@ -10,17 +10,17 @@ export function Breadcrumbs({
   items: Array<{ label: string; href?: string }>;
 }) {
   return (
-    <nav aria-label="Breadcrumb" className="mb-6 text-sm text-tea/80">
+    <nav aria-label="Breadcrumb" className="mb-6 text-sm text-ink/60">
       <ol className="flex flex-wrap items-center gap-1">
         {items.map((item, index) => (
           <li key={item.label} className="flex items-center gap-1">
             {index > 0 && <ChevronRight className="h-4 w-4" aria-hidden />}
             {item.href ? (
-              <Link href={`/${locale}${item.href}`} className="hover:text-tea">
+              <Link href={`/${locale}${item.href}`} className="hover:text-rice">
                 {item.label}
               </Link>
             ) : (
-              <span className="text-ink">{item.label}</span>
+              <span className="text-rice">{item.label}</span>
             )}
           </li>
         ))}

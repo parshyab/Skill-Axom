@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Layered hills at night">
+  <defs>
+    <linearGradient id="nsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#05080f"/>
+      <stop offset="100%" stop-color="#0f1a2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#nsky)"/>
+  <path d="M0 700 Q400 600 800 650 T1600 620 L1600 900 L0 900 Z" fill="#0a121f"/>
+  <path d="M0 760 Q500 680 900 710 T1600 690 L1600 900 L0 900 Z" fill="#060a12"/>
+  <path d="M0 820 Q600 770 1000 790 T1600 780 L1600 900 L0 900 Z" fill="#030508"/>
+  <rect x="0" y="800" width="1600" height="100" fill="#c9a227" opacity="0.08"/>
+</svg>

@@ -14,13 +14,13 @@ export function PathCards({
   professional: { title: string; body: string; cta: string };
 }) {
   return (
-    <section>
-      <h2 className="text-2xl font-bold text-tea">{heading}</h2>
-      <div className="mt-6 grid gap-4 md:grid-cols-2">
-        <div className="rounded-2xl border border-mist bg-white p-6">
+    <section className="section-pad py-12">
+      <h2 className="text-center text-2xl font-bold text-rice md:text-4xl">{heading}</h2>
+      <div className="mt-10 grid gap-4 md:grid-cols-2">
+        <div className="glass-card p-6 md:p-8">
           <GraduationCap className="h-8 w-8 text-tea" aria-hidden />
-          <h3 className="mt-3 text-xl font-semibold">{student.title}</h3>
-          <p className="mt-2 text-ink/80">{student.body}</p>
+          <h3 className="mt-4 text-xl font-semibold text-rice">{student.title}</h3>
+          <p className="mt-2 text-ink/75">{student.body}</p>
           <Link
             href={`/${locale}/start#student`}
             className="mt-4 inline-block font-semibold text-tea underline-offset-4 hover:underline"
@@ -28,10 +28,10 @@ export function PathCards({
             {student.cta}
           </Link>
         </div>
-        <div className="rounded-2xl border border-mist bg-white p-6">
+        <div className="glass-card p-6 md:p-8">
           <Briefcase className="h-8 w-8 text-tea" aria-hidden />
-          <h3 className="mt-3 text-xl font-semibold">{professional.title}</h3>
-          <p className="mt-2 text-ink/80">{professional.body}</p>
+          <h3 className="mt-4 text-xl font-semibold text-rice">{professional.title}</h3>
+          <p className="mt-2 text-ink/75">{professional.body}</p>
           <Link
             href={`/${locale}/start#professional`}
             className="mt-4 inline-block font-semibold text-tea underline-offset-4 hover:underline"

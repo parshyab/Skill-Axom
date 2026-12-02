@@ -14,7 +14,7 @@ export function LanguageSwitch() {
   return (
     <Link
       href={switched}
-      className="rounded-lg border border-mist bg-white px-3 py-1.5 text-sm font-medium text-tea hover:border-tea"
+      className="rounded-full border border-border bg-white/5 px-3 py-1.5 text-xs font-medium text-ink hover:border-tea/40 hover:text-rice"
       hrefLang={other}
     >
       {locale === "en" ? t("switch") : t("switchToEn")}

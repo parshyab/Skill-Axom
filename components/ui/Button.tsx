@@ -4,11 +4,10 @@ import { type ComponentProps } from "react";
 type Variant = "primary" | "secondary" | "ghost";
 
 const styles: Record<Variant, string> = {
-  primary:
-    "bg-muga text-ink hover:bg-[#b8921f] font-semibold shadow-sm",
-  secondary:
-    "bg-tea text-white hover:bg-tea-dark font-semibold",
-  ghost: "bg-white text-tea border border-mist hover:border-tea",
+  primary: "bg-muga text-surface hover:bg-[#e0b85a] font-semibold shadow-lg shadow-muga/20",
+  secondary: "bg-tea text-surface hover:bg-tea-dark font-semibold",
+  ghost:
+    "bg-white/5 text-rice border border-border hover:border-tea/50 hover:bg-white/10",
 };
 
 export function ButtonLink({
@@ -20,7 +19,7 @@ export function ButtonLink({
   return (
     <Link
       href={href}
-      className={`inline-flex items-center justify-center rounded-xl px-5 py-3 text-center transition-colors motion-safe:transition-opacity ${styles[variant]} ${className}`}
+      className={`inline-flex items-center justify-center rounded-full px-6 py-3 text-center text-sm transition-colors motion-safe:transition-opacity md:text-base ${styles[variant]} ${className}`}
       {...props}
     />
   );
@@ -33,7 +32,7 @@ export function Button({
 }: ComponentProps<"button"> & { variant?: Variant }) {
   return (
     <button
-      className={`inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold transition-colors motion-safe:transition-opacity disabled:opacity-50 ${styles[variant]} ${className}`}
+      className={`inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold transition-colors motion-safe:transition-opacity disabled:opacity-50 md:text-base ${styles[variant]} ${className}`}
       {...props}
     />
   );

@@ -20,13 +20,13 @@ export function FAQAccordion({
         return (
           <section
             key={item.question}
-            className="rounded-2xl border border-mist bg-white"
+            className="glass-card overflow-hidden"
           >
             <h3>
               <button
                 id={buttonId}
                 type="button"
-                className="flex w-full items-center justify-between gap-3 px-5 py-4 text-left font-semibold text-ink"
+                className="flex w-full items-center justify-between gap-3 px-5 py-4 text-left font-semibold text-rice"
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => setOpen(isOpen ? null : index)}
@@ -43,7 +43,7 @@ export function FAQAccordion({
               role="region"
               aria-labelledby={buttonId}
               hidden={!isOpen}
-              className="border-t border-mist px-5 py-4 text-ink/80"
+              className="border-t border-border px-5 py-4 text-ink/75"
             >
               {item.answer}
             </div>
