@@ -1,0 +1,65 @@
+{
+  "nav": {
+    "learn": "Learn",
+    "useAi": "Use AI",
+    "resources": "Resources",
+    "company": "Company",
+    "startHere": "Start here",
+    "courses": "Courses",
+    "prompts": "Prompt library",
+    "tools": "AI tools",
+    "demos": "Demos",
+    "downloads": "Free downloads",
+    "news": "AI news",
+    "about": "About",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "careers": "Careers",
+    "press": "Press",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "sitemap": "Sitemap"
+  },
+  "lang": {
+    "switch": "অসমীয়া",
+    "switchToEn": "English"
+  },
+  "common": {
+    "brand": "Skill Axom",
+    "copied": "Copied!",
+    "getItFree": "Get it free",
+    "copyPrompt": "Copy prompt",
+    "reserveSeat": "Reserve my seat",
+    "messageWhatsapp": "Message us on WhatsApp",
+    "startLearning": "Start learning",
+    "talkToUs": "Talk to us",
+    "followInstagram": "Follow @skillaxom",
+    "openPromptLibrary": "Open the prompt library",
+    "watchLesson": "Watch a 1-minute lesson",
+    "joinYearlyLearner": "Join Yearly Learner",
+    "joinYearlyPro": "Join Yearly Pro",
+    "requestWorkshop": "Request a workshop",
+    "sendWork": "Send us your work"
+  },
+  "leadForm": {
+    "name": "Your name",
+    "whatsapp": "WhatsApp number",
+    "email": "Email (optional)",
+    "interest": "What are you interested in?",
+    "interests": {
+      "aiBasics": "AI Basics",
+      "aiAtWork": "AI at Work",
+      "yearlyLearner": "Yearly Learner",
+      "yearlyPro": "Yearly Pro",
+      "workshop": "Workshop",
+      "download": "Download"
+    },
+    "submit": "Submit",
+    "thankYou": "Thank you! We will message you on WhatsApp soon.",
+    "honeypot": "Leave this empty"
+  },
+  "footer": {
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  }
+}

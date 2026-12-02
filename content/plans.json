@@ -1,0 +1,38 @@
+{
+  "courses": [
+    {
+      "id": "ai-basics",
+      "name": { "en": "AI Basics", "as": "AI Basics" },
+      "price": 499,
+      "billing": "one-time",
+      "razorpayEnv": "RZP_LINK_AI_BASICS",
+      "leadInterest": "AI Basics"
+    },
+    {
+      "id": "ai-at-work",
+      "name": { "en": "AI at Work", "as": "AI at Work" },
+      "price": 999,
+      "billing": "one-time",
+      "razorpayEnv": "RZP_LINK_AI_AT_WORK",
+      "leadInterest": "AI at Work"
+    }
+  ],
+  "yearly": [
+    {
+      "id": "yearly-learner",
+      "name": { "en": "Yearly Learner", "as": "Yearly Learner" },
+      "price": 2299,
+      "billing": "year",
+      "razorpayEnv": "RZP_LINK_YEARLY_LEARNER",
+      "leadInterest": "Yearly Learner"
+    },
+    {
+      "id": "yearly-pro",
+      "name": { "en": "Yearly Pro", "as": "Yearly Pro" },
+      "price": 8999,
+      "billing": "year",
+      "razorpayEnv": "RZP_LINK_YEARLY_PRO",
+      "leadInterest": "Yearly Pro"
+    }
+  ]
+}

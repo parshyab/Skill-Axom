@@ -1,0 +1,38 @@
+[
+  {
+    "id": "starter-guide",
+    "title": { "en": "AI Starter Guide (PDF)", "as": "AI Starter Guide (PDF)" },
+    "description": {
+      "en": "What AI is, which free tools to use, and your first 7 tasks",
+      "as": "AI কি, কোন মুক্ত সঁজুলি, প্ৰথম ৭ কাম"
+    },
+    "file": "/downloads/ai-starter-guide.pdf"
+  },
+  {
+    "id": "student-prompts",
+    "title": { "en": "Student Prompt Cards (PDF)", "as": "Student Prompt Cards (PDF)" },
+    "description": {
+      "en": "20 prompts for study, revision and exams",
+      "as": "পঢ়া, পুনৰীক্ষণ, পৰীক্ষাৰ ২০ prompts"
+    },
+    "file": "/downloads/student-prompt-cards.pdf"
+  },
+  {
+    "id": "office-pack",
+    "title": { "en": "Office Prompt Pack (PDF)", "as": "Office Prompt Pack (PDF)" },
+    "description": {
+      "en": "25 prompts for emails, reports, Excel and meetings",
+      "as": "ইমেইল, report, Excel, meetingৰ ২৫ prompts"
+    },
+    "file": "/downloads/office-prompt-pack.pdf"
+  },
+  {
+    "id": "safety-checklist",
+    "title": { "en": "AI Safety Checklist (PDF)", "as": "AI Safety Checklist (PDF)" },
+    "description": {
+      "en": "What never to share, and how to spot fake videos and voice scams",
+      "as": "কি কেতিয়াও শ্বেয়াৰ নকৰিব, নকল ভিডিঅ'/ভইচ চিনাক্ত"
+    },
+    "file": "/downloads/ai-safety-checklist.pdf"
+  }
+]

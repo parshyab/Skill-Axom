@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "study-exams",
+    "label": { "en": "Study & exams", "as": "পঢ়া আৰু পৰীক্ষা" }
+  },
+  {
+    "slug": "homework-help",
+    "label": { "en": "Homework help", "as": "Homework help" }
+  },
+  {
+    "slug": "office-emails",
+    "label": { "en": "Office emails", "as": "Office emails" }
+  },
+  {
+    "slug": "reports-excel",
+    "label": { "en": "Reports & Excel", "as": "Reports & Excel" }
+  },
+  {
+    "slug": "job-search-cv",
+    "label": { "en": "Job search & CV", "as": "Job search & CV" }
+  },
+  {
+    "slug": "daily-life",
+    "label": { "en": "Daily life", "as": "Daily life" }
+  },
+  {
+    "slug": "small-business",
+    "label": { "en": "Small business", "as": "Small business" }
+  }
+]

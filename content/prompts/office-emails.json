@@ -1,0 +1,18 @@
+{
+  "category": "office-emails",
+  "intro": {
+    "en": "Polite, professional emails in minutes. Paste your draft or describe the situation.",
+    "as": "ভদ্ৰ পেছাদাৰী ইমেইল মিনিটত। Draft paste কৰক বা পৰিস্থিতি বৰ্ণনা কৰক।"
+  },
+  "prompts": [
+    {
+      "id": "office-1",
+      "label": { "en": "Office email", "as": "Office email" },
+      "text": "Rewrite this email to sound polite and professional, under 100 words: [paste email]",
+      "safetyNote": {
+        "en": "Never paste OTPs, passwords, Aadhaar or bank numbers into any AI tool.",
+        "as": "কোনো AIত OTP, password, Aadhaar বা bank নম্বৰ কেতিয়াও paste নকৰিব।"
+      }
+    }
+  ]
+}

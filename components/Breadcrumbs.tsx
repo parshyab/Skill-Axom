@@ -1,0 +1,30 @@
+import Link from "next/link";
+import { ChevronRight } from "lucide-react";
+import type { Locale } from "@/lib/site";
+
+export function Breadcrumbs({
+  locale,
+  items,
+}: {
+  locale: Locale;
+  items: Array<{ label: string; href?: string }>;
+}) {
+  return (
+    <nav aria-label="Breadcrumb" className="mb-6 text-sm text-tea/80">
+      <ol className="flex flex-wrap items-center gap-1">
+        {items.map((item, index) => (
+          <li key={item.label} className="flex items-center gap-1">
+            {index > 0 && <ChevronRight className="h-4 w-4" aria-hidden />}
+            {item.href ? (
+              <Link href={`/${locale}${item.href}`} className="hover:text-tea">
+                {item.label}
+              </Link>
+            ) : (
+              <span className="text-ink">{item.label}</span>
+            )}
+          </li>
+        ))}
+      </ol>
+    </nav>
+  );
+}

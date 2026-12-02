@@ -1,0 +1,82 @@
+[
+  {
+    "question": {
+      "en": "I don't know anything about computers. Can I learn AI?",
+      "as": "মই কম্পিউটাৰ বিষয়ে একো নাজানো। AI শিকিব পাৰিমনে?"
+    },
+    "answer": {
+      "en": "Yes. If you can use WhatsApp, you can use AI. We start from zero.",
+      "as": "হয়। WhatsApp ব্যৱহাৰ কৰিব পাৰিলে AI-ও পাৰিব। আমি শূন্যৰ পৰা আৰম্ভ কৰোঁ।"
+    }
+  },
+  {
+    "question": {
+      "en": "Do I need a laptop?",
+      "as": "লেপটপ লাগেনে?"
+    },
+    "answer": {
+      "en": "No. Everything in AI Basics works on a phone.",
+      "as": "নাই। AI Basicsৰ সকলো কাম ফোনতেই হয়।"
+    }
+  },
+  {
+    "question": {
+      "en": "Is ChatGPT free?",
+      "as": "ChatGPT মুক্তনে?"
+    },
+    "answer": {
+      "en": "Yes, there's a free version that's enough to start. We'll tell you if and when a paid plan is worth it.",
+      "as": "হয়, আৰম্ভৰ বাবে মুক্ত সংস্কৰণ যথেষ্ট। কেতিয়া paid plan লাভজনক সেয়া আমি কওঁ।"
+    }
+  },
+  {
+    "question": {
+      "en": "Is it okay for students to use AI for homework?",
+      "as": "ছাত্ৰে homeworkৰ বাবে AI ব্যৱহাৰ কৰিব পাৰেনে?"
+    },
+    "answer": {
+      "en": "Use it to understand, practise and check your work, not to copy answers. We teach exactly how.",
+      "as": "বুজিব, অনুশীলন কৰিব, নিজৰ কাম পৰীক্ষা কৰিব—উত্তৰ copy কৰিব নালাগে। সেইটো আমি শিকাওঁ।"
+    }
+  },
+  {
+    "question": {
+      "en": "Will AI take my job?",
+      "as": "AI-এ মোৰ চাকৰি ল’বনে?"
+    },
+    "answer": {
+      "en": "AI is changing jobs, mostly by changing tasks. People who know how to use it well will have an advantage.",
+      "as": "AI-এ কাম সলনি কৰি আছে—বিশেষকৈ কৰ্মৰ ধৰণ। ভালদৰে ব্যৱহাৰ কৰাজনে সুবিধা পাব।"
+    }
+  },
+  {
+    "question": {
+      "en": "Can I ask questions in Assamese?",
+      "as": "অসমীয়াত প্ৰশ্ন কৰিব পাৰিমনে?"
+    },
+    "answer": {
+      "en": "Yes, in class and to ChatGPT itself.",
+      "as": "হয়, ক্লাছতো আৰু ChatGPTকো।"
+    }
+  },
+  {
+    "question": {
+      "en": "Is my data safe?",
+      "as": "মোৰ তথ্য সুৰক্ষিতনে?"
+    },
+    "answer": {
+      "en": "Never share passwords, OTPs, ID or bank numbers with AI tools. Our safety checklist explains the rest.",
+      "as": "Password, OTP, ID, bank নম্বৰ AIত কেতিয়াও দিব নালাগে। বাকীটো safety checklistত।"
+    }
+  },
+  {
+    "question": {
+      "en": "How do I join a course?",
+      "as": "কোৰ্ছত কেনেকৈ যোগ দিম?"
+    },
+    "answer": {
+      "en": "Fill in the form on the Courses page and we'll message you on WhatsApp.",
+      "as": "Courses পৃষ্ঠাৰ form ভৰাওক, আমি WhatsAppত message কৰিম।"
+    }
+  }
+]

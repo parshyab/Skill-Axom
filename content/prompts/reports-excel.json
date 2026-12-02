@@ -1,0 +1,18 @@
+{
+  "category": "reports-excel",
+  "intro": {
+    "en": "Formulas and explanations for spreadsheets—describe your columns and what you need.",
+    "as": "Spreadsheetৰ formula আৰু ব্যাখ্যা—column আৰু কৰিবলগা কাম বৰ্ণনা কৰক।"
+  },
+  "prompts": [
+    {
+      "id": "excel-1",
+      "label": { "en": "Excel", "as": "Excel" },
+      "text": "I have a sheet with columns [list columns]. Give me the formula to [what you want], and explain it in one line.",
+      "safetyNote": {
+        "en": "Never paste OTPs, passwords, Aadhaar or bank numbers into any AI tool.",
+        "as": "কোনো AIত OTP, password, Aadhaar বা bank নম্বৰ কেতিয়াও paste নকৰিব।"
+      }
+    }
+  ]
+}

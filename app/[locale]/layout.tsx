@@ -1,0 +1,49 @@
+import { NextIntlClientProvider } from "next-intl";
+import { getMessages, setRequestLocale } from "next-intl/server";
+import { Noto_Sans_Bengali, Inter } from "next/font/google";
+import { notFound } from "next/navigation";
+import { routing } from "@/i18n/routing";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+import { WhatsAppFloat } from "@/components/WhatsAppFloat";
+import { OrganizationJsonLd } from "@/lib/json-ld";
+import type { Locale } from "@/lib/site";
+
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const notoBengali = Noto_Sans_Bengali({
+  subsets: ["bengali"],
+  variable: "--font-noto-bengali",
+  display: "swap",
+});
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+export default async function LocaleLayout({
+  children,
+  params,
+}: {
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  if (!routing.locales.includes(locale as Locale)) notFound();
+  setRequestLocale(locale);
+  const messages = await getMessages();
+
+  return (
+    <NextIntlClientProvider messages={messages}>
+      <div
+        className={`${inter.variable} ${notoBengali.variable} locale-${locale} min-h-screen flex flex-col`}
+        lang={locale === "as" ? "as" : "en"}
+      >
+        <OrganizationJsonLd />
+        <Header locale={locale as Locale} />
+        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">{children}</main>
+        <Footer locale={locale as Locale} />
+        <WhatsAppFloat locale={locale as Locale} />
+      </div>
+    </NextIntlClientProvider>
+  );
+}

@@ -1,0 +1,65 @@
+{
+  "nav": {
+    "learn": "শিকক",
+    "useAi": "AI ব্যৱহাৰ",
+    "resources": "সম্পদ",
+    "company": "কোম্পানী",
+    "startHere": "ইয়াত আৰম্ভ কৰক",
+    "courses": "কোৰ্ছ",
+    "prompts": "Prompt লাইব্ৰেৰী",
+    "tools": "AI সঁজুলি",
+    "demos": "ডেমো",
+    "downloads": "মুক্ত ডাউনলোড",
+    "news": "AI খবৰ",
+    "about": "আমাৰ বিষয়ে",
+    "faq": "সঘনাই সোধা প্ৰশ্ন",
+    "contact": "যোগাযোগ",
+    "careers": "কেৰিয়াৰ",
+    "press": "প্ৰেছ",
+    "privacy": "গোপনীয়তা",
+    "terms": "চৰ্তাৱলী",
+    "sitemap": "ছাইটমেপ"
+  },
+  "lang": {
+    "switch": "English",
+    "switchToEn": "English"
+  },
+  "common": {
+    "brand": "Skill Axom",
+    "copied": "কপি হ’ল!",
+    "getItFree": "মুক্তভাৱে পাওক",
+    "copyPrompt": "Prompt কপি কৰক",
+    "reserveSeat": "মোৰ আসন ৰিজাৰ্ভ কৰক",
+    "messageWhatsapp": "WhatsAppত message কৰক",
+    "startLearning": "শিকিবলৈ আৰম্ভ কৰক",
+    "talkToUs": "আমাৰ সৈতে কথা পাতক",
+    "followInstagram": "@skillaxom follow কৰক",
+    "openPromptLibrary": "Prompt লাইব্ৰেৰী খোলক",
+    "watchLesson": "১ মিনিটৰ পাঠ চাওক",
+    "joinYearlyLearner": "Yearly Learner যোগ দিয়ক",
+    "joinYearlyPro": "Yearly Pro যোগ দিয়ক",
+    "requestWorkshop": "ৱর্কশ্বপ অনুৰোধ",
+    "sendWork": "আপোনাৰ কাম পঠাওক"
+  },
+  "leadForm": {
+    "name": "আপোনাৰ নাম",
+    "whatsapp": "WhatsApp নম্বৰ",
+    "email": "ইমেইল (ঐচ্ছিক)",
+    "interest": "কিহিলে আগ্ৰহী?",
+    "interests": {
+      "aiBasics": "AI Basics",
+      "aiAtWork": "AI at Work",
+      "yearlyLearner": "Yearly Learner",
+      "yearlyPro": "Yearly Pro",
+      "workshop": "ৱর্কশ্বপ",
+      "download": "ডাউনলোড"
+    },
+    "submit": "পঠিয়াওক",
+    "thankYou": "ধন্যবাদ! শীঘ্ৰে WhatsAppত message কৰিম।",
+    "honeypot": "খালী ৰাখক"
+  },
+  "footer": {
+    "email": "ইমেইল",
+    "whatsapp": "WhatsApp"
+  }
+}
