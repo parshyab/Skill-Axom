@@ -48,7 +48,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
 
         <FounderSpotlight locale={locale} />
 
-        <CinematicBand src={visuals.nightHills} alt="Night landscape" heightClass="my-12 h-[240px]" />
+        <CinematicBand src={visuals.nightHills} alt="Night landscape" heightClass="mt-4 h-[240px]" />
 
         <section>
           <p className="eyebrow">What we believe</p>
