@@ -1,6 +1,7 @@
 /** Site imagery paths — Nouva-style cinematic bands + portraits. */
 export const visuals = {
-  hero: "/images/cinematic-hero.svg",
+  hero: "/images/hero-community.jpg",
+  communityBand: "/images/community-band.jpg",
   canyon: "/images/cinematic-canyon.svg",
   nightHills: "/images/cinematic-night.svg",
   learning: "/images/cinematic-learning.svg",

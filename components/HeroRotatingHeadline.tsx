@@ -51,7 +51,8 @@ const phrases = [
 const ROTATE_MS = 3800;
 const ease = [0.22, 1, 0.36, 1] as const;
 
-export function HeroRotatingHeadline() {
+export function HeroRotatingHeadline({ align = "center" }: { align?: "center" | "responsive" }) {
+  const responsive = align === "responsive";
   const [index, setIndex] = useState(0);
   const reduce = useReducedMotion();
   const current = phrases[index];
@@ -65,10 +66,17 @@ export function HeroRotatingHeadline() {
   }, [reduce]);
 
   return (
-    <div className="mx-auto max-w-4xl">
+    <div
+      className={`max-w-4xl ${responsive ? "mx-auto w-full lg:mx-0" : "mx-auto"}`}
+    >
       <h1 className="hero-glow font-display text-[2.5rem] font-normal leading-[1.12] tracking-[-0.04em] text-rice sm:text-5xl md:text-6xl lg:text-[4.25rem]">
-        <span className="flex flex-col items-center gap-2 sm:gap-3" aria-live="polite">
-          <span className="flex flex-wrap items-baseline justify-center gap-x-2 gap-y-1">
+        <span
+          className={`flex flex-col gap-2 sm:gap-3 ${responsive ? "items-center lg:items-start" : "items-center"}`}
+          aria-live="polite"
+        >
+          <span
+            className={`flex flex-wrap items-baseline gap-x-2 gap-y-1 ${responsive ? "justify-center lg:justify-start" : "justify-center"}`}
+          >
             <span className="shrink-0">AI</span>
             <AnimatePresence mode="wait" initial={false}>
               <motion.span
