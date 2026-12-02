@@ -154,6 +154,8 @@
     object-position: center;
     background: #07080b;
     display: block;
+    /* iOS inline playback */
+    -webkit-playsinline: true;
   }
 
   .hero-step-rail {
