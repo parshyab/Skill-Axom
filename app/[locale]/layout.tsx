@@ -14,7 +14,7 @@ import { routing } from "@/i18n/routing";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
-import { OrganizationJsonLd } from "@/lib/json-ld";
+import { OrganizationJsonLd, WebSiteJsonLd } from "@/lib/json-ld";
 import type { Locale } from "@/lib/site";
 
 const onest = Onest({
@@ -73,6 +73,7 @@ export default async function LocaleLayout({
         lang={locale === "as" ? "as" : "en"}
       >
         <OrganizationJsonLd />
+        <WebSiteJsonLd />
         <Header locale={locale as Locale} />
         <main className="w-full flex-1">{children}</main>
         <Footer locale={locale as Locale} />

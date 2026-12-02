@@ -3,7 +3,7 @@ import { DemoGrid } from "@/components/DemoGrid";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ButtonLink } from "@/components/ui/Button";
 import { getDemos } from "@/lib/content";
-import { BreadcrumbJsonLd } from "@/lib/json-ld";
+import { BreadcrumbJsonLd, DemoVideosJsonLd } from "@/lib/json-ld";
 import { pageMetadata } from "@/lib/metadata";
 import { site, type Locale } from "@/lib/site";
 
@@ -24,6 +24,7 @@ export default async function DemosPage({ params }: { params: Promise<{ locale: 
           { name: "Demos", path: "/demos" },
         ]}
       />
+      <DemoVideosJsonLd locale={locale} />
       <Breadcrumbs locale={locale} items={[{ label: "Home", href: "" }, { label: "Demos" }]} />
       <h1 className="text-3xl font-bold text-tea">নিজৰ চকুৰে চাওক। (See it for yourself.)</h1>
       <p className="mt-4 text-lg text-ink/85">

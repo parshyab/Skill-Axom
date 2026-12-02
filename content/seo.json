@@ -136,5 +136,15 @@
   "terms": {
     "en": { "title": "Terms – Skill Axom", "description": "Draft terms for Skill Axom." },
     "as": { "title": "চৰ্তাৱলী – Skill Axom", "description": "Skill Axom চৰ্তাৱলী (খচৰা)।" }
+  },
+  "locations": {
+    "en": {
+      "title": "AI Courses by City in Assam – Skill Axom",
+      "description": "Live AI classes in Assamese for Guwahati, Jorhat, Dibrugarh, Silchar and more. Online plus local workshops."
+    },
+    "as": {
+      "title": "অসমৰ চহৰ অনুসৰি AI কোৰ্ছ – Skill Axom",
+      "description": "গুৱাহাটী, যোৰহাট, ডিব্ৰুগড়, শিলচৰ আদি ঠাইত অসমীয়া লাইভ AI ক্লাছ। অনলাইন আৰু স্থানীয় ৱৰ্কশ্বপ।"
+    }
   }
 }

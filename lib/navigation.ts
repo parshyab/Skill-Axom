@@ -11,6 +11,7 @@ export const navGroups = {
   resources: [
     { href: "/downloads", key: "downloads" as const },
     { href: "/news", key: "news" as const },
+    { href: "/locations", key: "locations" as const },
   ],
   company: [
     { href: "/about", key: "about" as const },

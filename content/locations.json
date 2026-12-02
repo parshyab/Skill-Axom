@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "guwahati",
+    "name": { "en": "Guwahati", "as": "গুৱাহাটী" },
+    "district": { "en": "Kamrup Metropolitan", "as": "কামৰূপ মহানগৰ" },
+    "headline": {
+      "en": "AI courses & workshops in Guwahati",
+      "as": "গুৱাহাটীত AI কোৰ্ছ আৰু ৱৰ্কশ্বপ"
+    },
+    "intro": {
+      "en": "Live online classes in Assamese for students and professionals in Guwahati. Join from your phone — we also host in-person AI workshops for schools and offices in the city when scheduled.",
+      "as": "গুৱাহাটীৰ ছাত্ৰ-কৰ্মচাৰীৰ বাবে অসমীয়াত লাইভ অনলাইন ক্লাছ। ফোনতেই যোগ দিয়ক — সময় মতি চহৰত স্কুল আৰু কাৰ্যালয়ৰ বাবে স্থানীয় ৱৰ্কশ্বপো হয়।"
+    },
+    "geo": { "latitude": 26.1445, "longitude": 91.7362 }
+  },
+  {
+    "slug": "jorhat",
+    "name": { "en": "Jorhat", "as": "যোৰহাট" },
+    "district": { "en": "Jorhat", "as": "যোৰহাট" },
+    "headline": {
+      "en": "Learn AI online from Jorhat",
+      "as": "যোৰহাটৰ পৰা অনলাইনত AI শিকক"
+    },
+    "intro": {
+      "en": "AI Basics and AI at Work in Assamese, built for learners in Jorhat and Upper Assam. WhatsApp support and optional district workshops.",
+      "as": "যোৰহাট আৰু উপাং অসমৰ বাবে অসমীয়া AI Basics আৰু AI at Work। WhatsApp সহায় আৰু জিলা ৱৰ্কশ্বপ।"
+    },
+    "geo": { "latitude": 26.7509, "longitude": 94.2037 }
+  },
+  {
+    "slug": "dibrugarh",
+    "name": { "en": "Dibrugarh", "as": "ডিব্ৰুগড়" },
+    "district": { "en": "Dibrugarh", "as": "ডিব্ৰুগড়" },
+    "headline": {
+      "en": "AI classes for Dibrugarh students & teams",
+      "as": "ডিব্ৰুগড়ৰ ছাত্ৰ আৰু দলৰ বাবে AI ক্লাছ"
+    },
+    "intro": {
+      "en": "Phone-first AI lessons in your language. Tea-sector professionals, college students and school batches across Dibrugarh district.",
+      "as": "আপোনাৰ ভাষাত ফোন-প্ৰথম AI পাঠ। চাহ খেতি, কলেজ আৰু স্কুল ডিব্ৰুগড় জিলাত।"
+    },
+    "geo": { "latitude": 27.4728, "longitude": 94.912 }
+  },
+  {
+    "slug": "silchar",
+    "name": { "en": "Silchar", "as": "শিলচৰ" },
+    "district": { "en": "Cachar", "as": "কাছাৰ" },
+    "headline": {
+      "en": "Assamese AI learning in Barak Valley (Silchar)",
+      "as": "বৰাক উপত্যকাত (শিলচৰ) অসমীয়া AI শিক্ষা"
+    },
+    "intro": {
+      "en": "Same live cohorts as the rest of Assam — prompts, demos and courses tuned for working professionals and students in Silchar.",
+      "as": "অসমৰ বাকী অংশৰ দৰেই লাইভ cohort — শিলচৰৰ কৰ্মচাৰী আৰু ছাত্ৰৰ বাবে prompts, ডেমো আৰু কোৰ্ছ।"
+    },
+    "geo": { "latitude": 24.8333, "longitude": 92.7789 }
+  },
+  {
+    "slug": "tezpur",
+    "name": { "en": "Tezpur", "as": "তেজপুৰ" },
+    "district": { "en": "Sonitpur", "as": "শোণিতপুৰ" },
+    "headline": {
+      "en": "AI workshops near Tezpur & Sonitpur",
+      "as": "তেজপুৰ আৰু শোণিতপুৰত AI ৱৰ্কশ্বপ"
+    },
+    "intro": {
+      "en": "Beginner-friendly AI in Assamese for colleges, offices and self-learners around Tezpur. Book a batch workshop via contact.",
+      "as": "তেজপুৰৰ কলেজ, অফিছ আৰু নিজে শিকোঁতাৰ বাবে সহজ অসমীয়া AI। যোগাযোগ কৰি ৱৰ্কশ্বপ বুক কৰক।"
+    },
+    "geo": { "latitude": 26.6338, "longitude": 92.8 }
+  },
+  {
+    "slug": "nagaon",
+    "name": { "en": "Nagaon", "as": "নগাওঁ" },
+    "district": { "en": "Nagaon", "as": "নগাওঁ" },
+    "headline": {
+      "en": "AI courses accessible from Nagaon",
+      "as": "নগাওঁৰ পৰা সুলভ AI কোৰ্ছ"
+    },
+    "intro": {
+      "en": "Live sessions you can join on mobile data. Exam prep prompts and office AI skills for Nagaon district.",
+      "as": "মোবাইল ডেটাত যোগ দিয়া লাইভ ছেচন। পৰীক্ষাৰ prompt আৰু অফিছ AI দক্ষতা নগাওঁ জিলাৰ বাবে।"
+    },
+    "geo": { "latitude": 26.3509, "longitude": 92.6881 }
+  }
+]
