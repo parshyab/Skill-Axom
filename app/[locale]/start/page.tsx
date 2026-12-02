@@ -33,6 +33,24 @@ export default async function StartPage({ params }: { params: Promise<{ locale: 
         "Try the Office prompt pack for one week",
       ],
     },
+    {
+      id: "small-business",
+      who: "Small business owner",
+      steps: [
+        "Draft a friendly WhatsApp reply to a customer question",
+        "Ask AI for three post ideas for your shop this week",
+        "Browse the business prompts and use one for sales or offers",
+      ],
+    },
+    {
+      id: "parents",
+      who: "Parent or family",
+      steps: [
+        "Set simple family rules for when kids can use AI",
+        "Try one short learning activity together on a phone or tablet",
+        "Read how to check AI answers before trusting them for schoolwork",
+      ],
+    },
   ];
 
   return (

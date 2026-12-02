@@ -1,0 +1,54 @@
+[
+  {
+    "id": "student",
+    "number": "01",
+    "image": "/images/paths/students.jpg",
+    "icon": "graduation",
+    "title": { "en": "Students & aspirants", "as": "Students & aspirants" },
+    "description": {
+      "en": "Understand hard lessons in simple Assamese, revise faster before exams, and learn to use AI honestly for homework.",
+      "as": "Understand hard lessons in simple Assamese, revise faster before exams, and learn to use AI honestly for homework."
+    },
+    "cta": { "en": "See this path", "as": "See this path" },
+    "highlight": true
+  },
+  {
+    "id": "professional",
+    "number": "02",
+    "image": "/images/paths/professionals.jpg",
+    "icon": "briefcase",
+    "title": { "en": "Working professionals (25+)", "as": "Working professionals (25+)" },
+    "description": {
+      "en": "Write emails and reports in minutes, make presentations, handle Excel, and keep your skills current as AI changes your workplace.",
+      "as": "Write emails and reports in minutes, make presentations, handle Excel, and keep your skills current as AI changes your workplace."
+    },
+    "cta": { "en": "See this path", "as": "See this path" },
+    "highlight": false
+  },
+  {
+    "id": "small-business",
+    "number": "03",
+    "image": "/images/paths/small-business.jpg",
+    "icon": "store",
+    "title": { "en": "Small business", "as": "Small business" },
+    "description": {
+      "en": "Sales prompts, WhatsApp templates, and marketing AI tools for shops and local business in Assam.",
+      "as": "Sales prompts, WhatsApp templates, and marketing AI tools for shops and local business in Assam."
+    },
+    "cta": { "en": "See this path", "as": "See this path" },
+    "highlight": false
+  },
+  {
+    "id": "parents",
+    "number": "04",
+    "image": "/images/paths/parents.jpg",
+    "icon": "heart",
+    "title": { "en": "Parents & families", "as": "Parents & families" },
+    "description": {
+      "en": "Safe AI rules, child guidance, and family learning plans you can try on a phone together.",
+      "as": "Safe AI rules, child guidance, and family learning plans you can try on a phone together."
+    },
+    "cta": { "en": "See this path", "as": "See this path" },
+    "highlight": false
+  }
+]

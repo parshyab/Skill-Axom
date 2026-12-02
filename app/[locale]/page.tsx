@@ -116,17 +116,8 @@ export default async function HomePage({
 
       <PathCards
         locale={locale}
-        heading="আপুনি কোন? (Which one are you?)"
-        student={{
-          title: "School students",
-          body: "Understand hard lessons in simple Assamese, revise faster before exams, and learn to use AI honestly for homework.",
-          cta: "Student path",
-        }}
-        professional={{
-          title: "Working professionals (25+)",
-          body: "Write emails and reports in minutes, make presentations, handle Excel, and keep your skills current as AI changes your workplace.",
-          cta: "Professional path",
-        }}
+        heading="আপুনি কোন? (Choose your AI path)"
+        subheading="Student, working professional, business owner, or parent — resources built for you."
       />
 
       <FeatureSplit

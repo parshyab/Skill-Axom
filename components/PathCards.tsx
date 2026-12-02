@@ -1,53 +1,97 @@
+import Image from "next/image";
 import Link from "next/link";
-import { GraduationCap, Briefcase } from "lucide-react";
+import { ArrowUpRight, Briefcase, GraduationCap, Heart, Store } from "lucide-react";
+import paths from "@/content/paths.json";
+import { t, type LocalizedString } from "@/lib/content-types";
 import { Reveal } from "./motion/Reveal";
 import type { Locale } from "@/lib/site";
+
+const icons = {
+  graduation: GraduationCap,
+  briefcase: Briefcase,
+  store: Store,
+  heart: Heart,
+} as const;
+
+type PathItem = {
+  id: string;
+  number: string;
+  image: string;
+  icon: keyof typeof icons;
+  title: LocalizedString;
+  description: LocalizedString;
+  cta: LocalizedString;
+  highlight: boolean;
+};
 
 export function PathCards({
   locale,
   heading,
-  student,
-  professional,
+  subheading,
 }: {
   locale: Locale;
   heading: string;
-  student: { title: string; body: string; cta: string };
-  professional: { title: string; body: string; cta: string };
+  subheading?: string;
 }) {
+  const items = paths as PathItem[];
+
   return (
     <section className="section-pad">
       <Reveal>
         <h2 className="text-center font-display text-3xl font-normal tracking-tight text-rice md:text-5xl">
           {heading}
         </h2>
+        {subheading ? (
+          <p className="mx-auto mt-4 max-w-2xl text-center text-sm text-ink/70 md:text-base">
+            {subheading}
+          </p>
+        ) : null}
       </Reveal>
-      <div className="mt-10 grid gap-4 md:grid-cols-2">
-        <Reveal delay={0.05}>
-          <div className="nouva-card p-6 md:p-8">
-            <GraduationCap className="h-6 w-6 text-rice/80" aria-hidden />
-            <h3 className="mt-4 text-xl font-medium text-rice">{student.title}</h3>
-            <p className="mt-2 text-sm text-ink/70">{student.body}</p>
-            <Link
-              href={`/${locale}/start#student`}
-              className="mt-4 inline-block text-sm font-medium text-rice underline-offset-4 hover:underline"
-            >
-              {student.cta}
-            </Link>
-          </div>
-        </Reveal>
-        <Reveal delay={0.1}>
-          <div className="nouva-card p-6 md:p-8">
-            <Briefcase className="h-6 w-6 text-rice/80" aria-hidden />
-            <h3 className="mt-4 text-xl font-medium text-rice">{professional.title}</h3>
-            <p className="mt-2 text-sm text-ink/70">{professional.body}</p>
-            <Link
-              href={`/${locale}/start#professional`}
-              className="mt-4 inline-block text-sm font-medium text-rice underline-offset-4 hover:underline"
-            >
-              {professional.cta}
-            </Link>
-          </div>
-        </Reveal>
+      <div className="mt-10 grid gap-5 sm:grid-cols-2">
+        {items.map((item, index) => {
+          const Icon = icons[item.icon];
+          return (
+            <Reveal key={item.id} delay={index * 0.06}>
+              <article
+                className={`group overflow-hidden rounded-[20px] border bg-surface-2 transition-shadow ${
+                  item.highlight
+                    ? "border-[#e8767a]/40 shadow-[0_0_0_1px_rgba(232,118,122,0.15),0_12px_40px_rgba(232,118,122,0.12)]"
+                    : "border-border hover:border-white/15"
+                }`}
+              >
+                <div className="relative aspect-[16/10] overflow-hidden">
+                  <Image
+                    src={item.image}
+                    alt=""
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                    sizes="(max-width: 640px) 100vw, 50vw"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-surface/20" />
+                  <span className="absolute right-3 top-3 rounded-lg bg-black/40 px-2 py-1 font-display text-sm text-rice/90 backdrop-blur-sm">
+                    {item.number}
+                  </span>
+                </div>
+                <div className="p-5 md:p-6">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#e8767a]/15 text-[#e8767a]">
+                    <Icon className="h-5 w-5" strokeWidth={1.75} aria-hidden />
+                  </div>
+                  <h3 className="mt-4 text-lg font-medium text-rice md:text-xl">
+                    {t(item.title, locale)}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-ink/70">{t(item.description, locale)}</p>
+                  <Link
+                    href={`/${locale}/start#${item.id}`}
+                    className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-[#e8767a] transition-colors hover:text-[#f09093]"
+                  >
+                    {t(item.cta, locale)}
+                    <ArrowUpRight className="h-4 w-4" aria-hidden />
+                  </Link>
+                </div>
+              </article>
+            </Reveal>
+          );
+        })}
       </div>
     </section>
   );
