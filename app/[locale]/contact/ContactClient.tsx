@@ -20,7 +20,7 @@ export function ContactClient({ locale }: { locale: Locale }) {
         <li>
           WhatsApp:{" "}
           <a href={whatsappUrl(locale)} className="text-tea underline">
-            {site.whatsapp || "[WHATSAPP_NUMBER]"}
+            {site.whatsapp}
           </a>
         </li>
         <li>
