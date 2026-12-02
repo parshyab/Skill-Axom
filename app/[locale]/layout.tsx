@@ -7,6 +7,7 @@ import {
   Noto_Sans_Meetei_Mayek,
   Noto_Sans_Tamil,
   Onest,
+  Poppins,
 } from "next/font/google";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
@@ -19,6 +20,12 @@ import type { Locale } from "@/lib/site";
 const onest = Onest({
   subsets: ["latin"],
   variable: "--font-onest",
+  display: "swap",
+});
+const poppins = Poppins({
+  weight: ["300", "500", "600"],
+  subsets: ["latin"],
+  variable: "--font-poppins",
   display: "swap",
 });
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -62,7 +69,7 @@ export default async function LocaleLayout({
   return (
     <NextIntlClientProvider messages={messages}>
       <div
-        className={`${onest.variable} ${inter.variable} ${notoBengali.variable} ${notoDevanagari.variable} ${notoTamil.variable} ${notoMeetei.variable} locale-${locale} flex min-h-screen flex-col bg-surface text-ink`}
+        className={`${onest.variable} ${inter.variable} ${poppins.variable} ${notoBengali.variable} ${notoDevanagari.variable} ${notoTamil.variable} ${notoMeetei.variable} locale-${locale} flex min-h-screen flex-col bg-surface text-ink`}
         lang={locale === "as" ? "as" : "en"}
       >
         <OrganizationJsonLd />

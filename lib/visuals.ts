@@ -7,4 +7,7 @@ export const visuals = {
   learning: "/images/cinematic-learning.svg",
   founderPortrait: "/images/parshya-portrait.png",
   downloadsPdfs: "/images/downloads-pdfs.jpg",
+  heroCinematicFerry: "/images/hero-cinematic-ferry.jpg",
+  heroStoryVideo: "/videos/skill-axom-hero-video-web.mp4",
+  heroStoryPoster: "/hero-poster.jpg",
 } as const;
