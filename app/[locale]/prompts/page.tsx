@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { setRequestLocale } from "next-intl/server";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageFrame } from "@/components/PageFrame";
 import { getPromptCategories } from "@/lib/content";
 import { BreadcrumbJsonLd } from "@/lib/json-ld";
 import { pageMetadata } from "@/lib/metadata";
+import { visuals } from "@/lib/visuals";
 import { t } from "@/lib/content";
 import type { Locale } from "@/lib/site";
 
@@ -18,7 +19,7 @@ export default async function PromptsPage({ params }: { params: Promise<{ locale
   const categories = getPromptCategories();
 
   return (
-    <div>
+    <>
       <BreadcrumbJsonLd
         locale={locale}
         items={[
@@ -26,26 +27,29 @@ export default async function PromptsPage({ params }: { params: Promise<{ locale
           { name: "Prompt library", path: "/prompts" },
         ]}
       />
-      <Breadcrumbs locale={locale} items={[{ label: "Home", href: "" }, { label: "Prompt library" }]} />
-      <h1 className="text-3xl font-bold text-tea">কপি কৰক, পেষ্ট কৰক, কাম শেষ। (Copy, paste, done.)</h1>
-      <p className="mt-4 text-lg text-ink/85">
-        Free prompts tested in English and Assamese. Fill in the [brackets] with your own details.
-      </p>
-      <ul className="mt-8 grid gap-3 sm:grid-cols-2">
-        {categories.map((cat) => (
-          <li key={cat.slug}>
-            <Link
-              href={`/${locale}/prompts/${cat.slug}`}
-              className="block rounded-2xl border border-mist bg-white px-5 py-4 font-semibold text-tea hover:border-tea"
-            >
-              {t(cat.label, locale)}
-            </Link>
-          </li>
-        ))}
-      </ul>
-      <p className="mt-10 rounded-2xl border border-mist bg-white p-5 text-sm text-ink/80">
-        Never paste OTPs, passwords, Aadhaar or bank numbers into any AI tool.
-      </p>
-    </div>
+      <PageFrame
+        locale={locale}
+        title="কপি কৰক, পেষ্ট কৰক, কাম শেষ। (Copy, paste, done.)"
+        description="Free prompts tested in English and Assamese. Fill in the [brackets] with your own details."
+        image={visuals.nightHills}
+        breadcrumbs={[{ label: "Home", href: "" }, { label: "Prompt library" }]}
+      >
+        <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+          {categories.map((cat) => (
+            <li key={cat.slug}>
+              <Link
+                href={`/${locale}/prompts/${cat.slug}`}
+                className="nouva-card block px-5 py-4 text-rice transition-colors hover:border-white/15"
+              >
+                {t(cat.label, locale)}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <p className="nouva-card mt-10 p-5 text-sm text-ink/70">
+          Never paste OTPs, passwords, Aadhaar or bank numbers into any AI tool.
+        </p>
+      </PageFrame>
+    </>
   );
 }

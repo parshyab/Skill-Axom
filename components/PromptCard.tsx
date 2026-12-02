@@ -27,14 +27,14 @@ export function PromptCard({
   }
 
   return (
-    <article className="glass-card p-6 md:p-8">
-      <p className="text-sm font-medium text-tea">{categoryLabel}</p>
-      <p className="mt-3 font-mono text-sm leading-relaxed text-ink/90 md:text-base">{promptText}</p>
-      <div className="mt-5 flex flex-wrap items-center gap-3">
-        <Button type="button" onClick={copy} variant="secondary">
+    <article className="nouva-card p-6 md:p-8">
+      <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-ink">{categoryLabel}</p>
+      <p className="mt-3 font-mono text-sm leading-relaxed text-rice/90 md:text-base">{promptText}</p>
+      <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+        <Button type="button" onClick={copy} variant="primary">
           {copied ? t("copied") : t("copyPrompt")}
         </Button>
-        <p className="text-sm text-ink/60">{smallPrint}</p>
+        <p className="text-[13px] text-ink/65">{smallPrint}</p>
       </div>
     </article>
   );

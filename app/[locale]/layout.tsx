@@ -1,6 +1,6 @@
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
-import { Noto_Sans_Bengali, Inter } from "next/font/google";
+import { Noto_Sans_Bengali, Inter, Onest } from "next/font/google";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { Header } from "@/components/Header";
@@ -9,6 +9,11 @@ import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { OrganizationJsonLd } from "@/lib/json-ld";
 import type { Locale } from "@/lib/site";
 
+const onest = Onest({
+  subsets: ["latin"],
+  variable: "--font-onest",
+  display: "swap",
+});
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const notoBengali = Noto_Sans_Bengali({
   subsets: ["bengali"],
@@ -35,12 +40,12 @@ export default async function LocaleLayout({
   return (
     <NextIntlClientProvider messages={messages}>
       <div
-        className={`${inter.variable} ${notoBengali.variable} locale-${locale} flex min-h-screen flex-col bg-surface`}
+        className={`${onest.variable} ${inter.variable} ${notoBengali.variable} locale-${locale} flex min-h-screen flex-col bg-surface text-ink`}
         lang={locale === "as" ? "as" : "en"}
       >
         <OrganizationJsonLd />
         <Header locale={locale as Locale} />
-        <main className="w-full flex-1 pt-[65px]">{children}</main>
+        <main className="w-full flex-1">{children}</main>
         <Footer locale={locale as Locale} />
         <WhatsAppFloat locale={locale as Locale} />
       </div>

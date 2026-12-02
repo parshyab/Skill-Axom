@@ -9,6 +9,10 @@ import { ButtonLink } from "@/components/ui/Button";
 import { CinematicBand } from "@/components/CinematicBand";
 import { FeatureSplit } from "@/components/FeatureSplit";
 import { FounderSpotlight } from "@/components/FounderSpotlight";
+import { StatRow } from "@/components/nouva/StatRow";
+import { DashboardCard } from "@/components/nouva/DashboardCard";
+import { FeatureGrid } from "@/components/nouva/FeatureGrid";
+import { Reveal } from "@/components/motion/Reveal";
 import { pageMetadata } from "@/lib/metadata";
 import { visuals } from "@/lib/visuals";
 import { whatsappUrl, type Locale } from "@/lib/site";
@@ -40,7 +44,7 @@ export default async function HomePage({
   };
 
   return (
-    <div className="space-y-0">
+    <div>
       <Hero
         h1={hero.h1}
         subLine={hero.subLine}
@@ -51,23 +55,52 @@ export default async function HomePage({
         secondaryLabel={t("watchLesson")}
       />
 
-      <section className="section-pad border-b border-border py-8 text-center">
-        <Link
-          href={`/${locale}/start`}
-          className="text-sm font-medium text-tea hover:text-rice"
-        >
-          New here? Take your first AI step in 10 minutes → Start here
-        </Link>
-      </section>
+      <Reveal>
+        <section className="border-b border-border py-4 text-center">
+          <Link href={`/${locale}/start`} className="text-[13px] text-rice/70 hover:text-rice">
+            New here? Take your first AI step in 10 minutes → Start here
+          </Link>
+        </section>
+      </Reveal>
+
+      <StatRow />
 
       <CinematicBand src={visuals.canyon} alt="Canyon at dusk">
-        <p className="max-w-2xl text-xl font-semibold text-rice md:text-2xl">
+        <p className="font-display max-w-2xl text-2xl font-normal tracking-tight text-rice md:text-4xl">
           The way people study and work is changing. Most lessons are still only in English.
         </p>
       </CinematicBand>
 
       <section className="section-pad">
-        <p className="eyebrow text-center">Try it now</p>
+        <Reveal>
+          <p className="eyebrow text-center">What Skill Axom does</p>
+          <h2 className="mt-3 text-center font-display text-3xl font-normal tracking-tight text-rice md:text-5xl">
+            Three shifts for learners in the Northeast.
+          </h2>
+        </Reveal>
+        <div className="mt-12 grid gap-5 md:grid-cols-3">
+          <DashboardCard
+            title="Copy prompts that work"
+            description="Paste into ChatGPT or Gemini, fill in the brackets, press send."
+            delay={0}
+          />
+          <DashboardCard
+            title="Live classes in Assamese"
+            description="Ask questions on the spot — on your phone, with no coding."
+            delay={0.08}
+          />
+          <DashboardCard
+            title="Stay safe and honest"
+            description="We teach what not to share with AI and how to spot fakes."
+            delay={0.16}
+          />
+        </div>
+      </section>
+
+      <section className="section-pad border-y border-border">
+        <Reveal>
+          <p className="eyebrow text-center">Try it now</p>
+        </Reveal>
         <div className="mx-auto mt-8 max-w-3xl">
           <PromptCard
             categoryLabel="For working professionals · Office email"
@@ -76,7 +109,7 @@ export default async function HomePage({
             categorySlug="office-emails"
           />
         </div>
-        <p className="mt-8 text-center text-sm text-ink/60">
+        <p className="mt-8 text-center text-[13px] text-ink/70">
           Assamese + English · No coding needed · Free prompt library · Built by people who build AI
         </p>
       </section>
@@ -113,16 +146,20 @@ export default async function HomePage({
             },
           ]}
         />
-        <ButtonLink href={`/${locale}/prompts`} className="mt-6">
+        <ButtonLink href={`/${locale}/prompts`} className="mt-6" variant="primary">
           {t("openPromptLibrary")}
         </ButtonLink>
       </FeatureSplit>
 
-      <CinematicBand src={visuals.nightHills} alt="Night hills" heightClass="h-[340px]" />
+      <CinematicBand src={visuals.nightHills} alt="Night hills" heightClass="h-[min(50vw,380px)]" />
 
       <section className="section-pad">
-        <p className="eyebrow">Start with these guides</p>
-        <h2 className="mt-2 text-3xl font-bold text-rice">Small steps, same day.</h2>
+        <Reveal>
+          <p className="eyebrow">Start with these guides</p>
+          <h2 className="mt-2 font-display text-3xl font-normal tracking-tight text-rice md:text-4xl">
+            Small steps, same day.
+          </h2>
+        </Reveal>
         <div className="mt-8">
           <GuideList
             items={[
@@ -143,6 +180,8 @@ export default async function HomePage({
         </div>
       </section>
 
+      <FeatureGrid />
+
       <FeatureSplit
         eyebrow="Free downloads"
         title="PDFs you can use today"
@@ -151,7 +190,7 @@ export default async function HomePage({
         imageAlt="Skill Axom founder portrait"
         reverse
       >
-        <ButtonLink href={`/${locale}/downloads`} variant="secondary">
+        <ButtonLink href={`/${locale}/downloads`} variant="primary">
           Get them free
         </ButtonLink>
       </FeatureSplit>
@@ -168,45 +207,20 @@ export default async function HomePage({
         </ButtonLink>
       </FeatureSplit>
 
-      <section className="section-pad bg-surface-2/50">
-        <p className="eyebrow text-center">Why learn with Skill Axom</p>
-        <ul className="mx-auto mt-10 grid max-w-4xl gap-4 md:grid-cols-2">
-          {[
-            {
-              title: "Assamese first.",
-              body: "We teach in the language you think in, with English for the tech words.",
-            },
-            {
-              title: "Built by practitioners.",
-              body: "Our founder builds AI products for companies like Nykaa and OnePlus.",
-            },
-            {
-              title: "Practical, not theory.",
-              body: "Every lesson ends with something you do on your phone the same day.",
-            },
-            {
-              title: "Safe and honest.",
-              body: "We teach what not to share with AI and how to spot fakes.",
-            },
-          ].map((item) => (
-            <li key={item.title} className="glass-card p-5">
-              <strong className="text-tea">{item.title}</strong>{" "}
-              <span className="text-ink/75">{item.body}</span>
-            </li>
-          ))}
-        </ul>
-      </section>
-
       <div className="section-pad py-0">
         <FounderSpotlight locale={locale} />
       </div>
 
       <section className="section-pad text-center">
-        <h2 className="text-2xl font-bold text-rice md:text-3xl">
-          AI-ৰ প্ৰথম খোজ আজিয়েই দিয়ক। (Take your first AI step today.)
-        </h2>
+        <Reveal>
+          <h2 className="font-display text-3xl font-normal tracking-tight text-rice md:text-4xl">
+            AI-ৰ প্ৰথম খোজ আজিয়েই দিয়ক। (Take your first AI step today.)
+          </h2>
+        </Reveal>
         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-          <ButtonLink href={`/${locale}/start`}>{tNav("startHere")}</ButtonLink>
+          <ButtonLink href={`/${locale}/start`} variant="primary">
+            {tNav("startHere")}
+          </ButtonLink>
           <ButtonLink href={whatsappUrl(locale)} variant="ghost">
             {t("messageWhatsapp")}
           </ButtonLink>

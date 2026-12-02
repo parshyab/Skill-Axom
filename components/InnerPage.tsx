@@ -1,10 +1,9 @@
 import { PageHero } from "./PageHero";
-import { visuals } from "@/lib/visuals";
 
 export function InnerPage({
   title,
   description,
-  image = visuals.learning,
+  image = "/images/cinematic-learning.svg",
   imageAlt = "Skill Axom",
   children,
 }: {
@@ -15,7 +14,7 @@ export function InnerPage({
   children: React.ReactNode;
 }) {
   return (
-    <div className="mx-auto max-w-6xl px-4 pb-16">
+    <div className="mx-auto max-w-[1120px] px-5 pb-20 pt-24 md:px-8 md:pt-28">
       <PageHero title={title} description={description} imageSrc={image} imageAlt={imageAlt} />
       {children}
     </div>
