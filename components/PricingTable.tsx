@@ -47,25 +47,25 @@ export function PricingTable({
   const plans = getPlans().yearly;
   return (
     <section className="mt-12">
-      <h2 className="text-2xl font-bold text-tea">{heading}</h2>
+      <h2 className="font-display text-3xl font-normal tracking-tight text-rice md:text-4xl">{heading}</h2>
       <div className="mt-6 hidden overflow-x-auto md:block">
-        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+        <table className="nouva-card w-full min-w-[640px] overflow-hidden border-collapse text-left text-sm text-ink">
           <thead>
-            <tr className="border-b border-mist">
+            <tr className="border-b border-border">
               <th className="p-3" />
-              <th className="p-3 font-semibold text-tea">
+              <th className="p-3 font-medium text-rice">
                 {t(plans[0].name, locale)}
               </th>
-              <th className="p-3 font-semibold text-tea">
+              <th className="p-3 font-medium text-rice">
                 {t(plans[1].name, locale)}
               </th>
             </tr>
-            <tr className="border-b border-mist bg-white">
+            <tr className="border-b border-border bg-white/5">
               <th className="p-3 text-ink/70">{subcols.price}</th>
               <td className="p-3 font-medium">{formatInr(plans[0].price)} / year</td>
               <td className="p-3 font-medium">{formatInr(plans[1].price)} / year</td>
             </tr>
-            <tr className="border-b border-mist">
+            <tr className="border-b border-border">
               <th className="p-3 text-ink/70">{subcols.bestFor}</th>
               <td className="p-3 text-ink/80">
                 Self-paced learners who want everything recorded
@@ -77,7 +77,7 @@ export function PricingTable({
           </thead>
           <tbody>
             {features.map((f) => (
-              <tr key={f.key} className="border-b border-mist bg-white">
+              <tr key={f.key} className="border-b border-border bg-transparent">
                 <th className="p-3 font-normal text-ink/90">{f.label}</th>
                 <td className="p-3 text-center">{matrix[f.key][0] ? "✓" : ""}</td>
                 <td className="p-3 text-center">{matrix[f.key][1] ? "✓" : ""}</td>
@@ -112,9 +112,9 @@ export function PricingTable({
           const plan = plans[col];
           const razorpayKey = col === 0 ? "yearlyLearner" : "yearlyPro";
           return (
-            <div key={id} className="rounded-2xl border border-mist bg-white p-5">
-              <h3 className="text-xl font-semibold text-tea">{t(plan.name, locale)}</h3>
-              <p className="mt-1 font-medium">{formatInr(plan.price)} / year</p>
+            <div key={id} className="nouva-card p-5 md:p-6">
+              <h3 className="text-xl font-medium text-rice">{t(plan.name, locale)}</h3>
+              <p className="mt-1 font-medium text-rice">{formatInr(plan.price)} / year</p>
               <ul className="mt-4 space-y-2 text-sm text-ink/80">
                 {features.map((f) =>
                   matrix[f.key][col] ? (

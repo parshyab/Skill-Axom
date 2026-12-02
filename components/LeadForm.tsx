@@ -60,8 +60,8 @@ export function LeadForm({
 
   if (status === "done") {
     return (
-      <div className="rounded-2xl border border-mist bg-white p-6">
-        <p className="font-semibold text-tea">{t("thankYou")}</p>
+      <div className="nouva-card p-6">
+        <p className="font-medium text-rice">{t("thankYou")}</p>
         <ButtonLink
           href={whatsappUrl(locale)}
           className="mt-4"
@@ -77,39 +77,39 @@ export function LeadForm({
   return (
     <form onSubmit={onSubmit} className="space-y-4">
       <label className="block">
-        <span className="text-sm font-medium text-ink">{t("name")}</span>
+        <span className="text-sm font-medium text-rice/90">{t("name")}</span>
         <input
           name="name"
           required
           autoComplete="name"
-          className="mt-1 w-full rounded-xl border border-mist bg-white px-3 py-2"
+          className="mt-1 w-full rounded-xl border border-border bg-white/5 px-3 py-2.5 text-rice"
         />
       </label>
       <label className="block">
-        <span className="text-sm font-medium text-ink">{t("whatsapp")}</span>
+        <span className="text-sm font-medium text-rice/90">{t("whatsapp")}</span>
         <input
           name="whatsapp"
           required
           type="tel"
           autoComplete="tel"
-          className="mt-1 w-full rounded-xl border border-mist bg-white px-3 py-2"
+          className="mt-1 w-full rounded-xl border border-border bg-white/5 px-3 py-2.5 text-rice"
         />
       </label>
       <label className="block">
-        <span className="text-sm font-medium text-ink">{t("email")}</span>
+        <span className="text-sm font-medium text-rice/90">{t("email")}</span>
         <input
           name="email"
           type="email"
           autoComplete="email"
-          className="mt-1 w-full rounded-xl border border-mist bg-white px-3 py-2"
+          className="mt-1 w-full rounded-xl border border-border bg-white/5 px-3 py-2.5 text-rice"
         />
       </label>
       <label className="block">
-        <span className="text-sm font-medium text-ink">{t("interest")}</span>
+        <span className="text-sm font-medium text-rice/90">{t("interest")}</span>
         <select
           name="interest"
           defaultValue={defaultInterest}
-          className="mt-1 w-full rounded-xl border border-mist bg-white px-3 py-2"
+          className="mt-1 w-full rounded-xl border border-border bg-white/5 px-3 py-2.5 text-rice"
         >
           {interests.map((value) => (
             <option key={value} value={value}>

@@ -14,36 +14,46 @@ export async function Footer({ locale }: { locale: Locale }) {
   const tf = await getTranslations({ locale, namespace: "footer" });
 
   return (
-    <footer className="mt-20 border-t border-border">
-      <CinematicBand src={visuals.nightHills} alt="Layered hills at night" heightClass="h-[280px]">
-        <div className="text-center">
-          <h2 className="text-2xl font-bold text-rice md:text-3xl">
-            AI-ৰ প্ৰথম খোজ আজিয়েই দিয়ক।
+    <footer className="border-t border-border">
+      <CinematicBand src={visuals.hero} alt="Horizon at dusk" heightClass="h-[min(60vw,480px)]">
+        <div className="mx-auto max-w-lg text-center">
+          <h2 className="font-display text-3xl font-normal tracking-tight text-rice md:text-5xl">
+            The work doesn&apos;t stop. Neither does learning.
           </h2>
-          <p className="mt-2 text-ink/80">Take your first AI step today.</p>
-          <ButtonLink href={`/${locale}/start`} className="mt-6">
+          <p className="mt-3 text-sm text-ink/80">
+            From your first prompt to live classes — Skill Axom grows with you.
+          </p>
+          <ButtonLink href={`/${locale}/start`} className="mt-8" variant="primary">
             {t("startHere")}
           </ButtonLink>
         </div>
       </CinematicBand>
-      <div className="bg-surface-2 px-4 py-12">
-        <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-2 lg:grid-cols-4">
-          {groupKeys.map((group) => (
-            <div key={group}>
-              <h2 className="eyebrow">{t(group)}</h2>
-              <ul className="mt-4 space-y-2 text-sm">
-                {navGroups[group].map((item) => (
-                  <li key={item.href}>
-                    <Link href={`/${locale}${item.href}`} className="text-ink/70 hover:text-tea">
-                      {t(item.key)}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+      <div className="bg-surface px-5 py-14 md:px-8">
+        <div className="mx-auto flex max-w-[1120px] flex-col gap-10 md:flex-row md:justify-between">
+          <div>
+            <p className="font-display text-lg text-rice">Skill Axom</p>
+            <p className="mt-2 max-w-xs text-sm text-ink/65">
+              Learn AI in Assamese for students and working professionals in Northeast India.
+            </p>
+          </div>
+          <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+            {groupKeys.map((group) => (
+              <div key={group}>
+                <p className="eyebrow text-ink/80">{t(group)}</p>
+                <ul className="mt-3 space-y-2 text-sm">
+                  {navGroups[group].map((item) => (
+                    <li key={item.href}>
+                      <Link href={`/${locale}${item.href}`} className="text-ink/65 hover:text-rice">
+                        {t(item.key)}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
         </div>
-        <div className="mx-auto mt-10 flex max-w-6xl flex-col gap-4 border-t border-border pt-8 text-sm text-ink/70 md:flex-row md:items-center md:justify-between">
+        <div className="mx-auto mt-12 flex max-w-[1120px] flex-col gap-4 border-t border-border pt-8 text-[13px] text-ink/60 md:flex-row md:items-center md:justify-between">
           <div className="flex flex-wrap gap-4">
             <Link href={`/${locale}/privacy`}>{t("privacy")}</Link>
             <Link href={`/${locale}/terms`}>{t("terms")}</Link>
@@ -51,33 +61,33 @@ export async function Footer({ locale }: { locale: Locale }) {
           </div>
           <div className="flex items-center gap-3">
             {site.social.instagram ? (
-              <a href={site.social.instagram} aria-label="Instagram" className="text-tea">
-                <Share2 className="h-5 w-5" />
+              <a href={site.social.instagram} aria-label="Instagram" className="text-rice/80">
+                <Share2 className="h-4 w-4" />
               </a>
             ) : (
               <span>Instagram @skillaxom</span>
             )}
             {site.social.youtube ? (
-              <a href={site.social.youtube} aria-label="YouTube" className="text-tea">
-                <Globe className="h-5 w-5" />
+              <a href={site.social.youtube} aria-label="YouTube" className="text-rice/80">
+                <Globe className="h-4 w-4" />
               </a>
             ) : null}
           </div>
-          <div className="space-y-1">
+          <div>
             <p>
               <Mail className="mr-1 inline h-4 w-4" aria-hidden />
-              <a href={`mailto:${site.contactEmail}`} className="text-tea">
+              <a href={`mailto:${site.contactEmail}`} className="hover:text-rice">
                 {site.contactEmail}
               </a>
             </p>
             <p>
-              <a href={whatsappUrl(locale)} className="text-tea">
+              <a href={whatsappUrl(locale)} className="hover:text-rice">
                 {tf("whatsapp")}
               </a>
             </p>
           </div>
         </div>
-        <p className="mx-auto mt-6 max-w-6xl text-center text-xs text-ink/40">
+        <p className="mx-auto mt-6 max-w-[1120px] text-center text-xs text-ink/40">
           © {new Date().getFullYear()} Skill Axom
         </p>
       </div>
