@@ -136,3 +136,17 @@ export function jumpToShot(ms: number, shotIndex: number): number {
   const loop = Math.floor(ms / LOOP_MS) * LOOP_MS;
   return loop + shot.startMs;
 }
+
+/** Active step for UI sync (video or canvas timeline). */
+export function activeShotIndexAtMs(ms: number): number {
+  const phase = shotAtTime(ms);
+  if (phase.kind === "transition" && phase.from !== undefined && phase.to !== undefined) {
+    return phase.transitionT > 0.45 ? phase.to : phase.from;
+  }
+  return phase.shotIndex;
+}
+
+export function shotStartSec(shotIndex: number): number {
+  const shot = HERO_SHOTS[shotIndex];
+  return shot ? shot.startMs / 1000 : 0;
+}
