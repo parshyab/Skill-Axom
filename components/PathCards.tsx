@@ -59,15 +59,15 @@ export function PathCards({
                     : "border-border hover:border-white/15"
                 }`}
               >
-                <div className="relative aspect-[16/10] overflow-hidden">
+                <div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-[#0a0f16]">
                   <Image
                     src={item.image}
                     alt=""
                     fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                    className="object-contain object-center p-1 transition-transform duration-500 group-hover:scale-[1.01]"
                     sizes="(max-width: 640px) 100vw, 50vw"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-surface/80 via-transparent to-surface/20" />
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-surface-2 to-transparent" />
                   <span className="absolute right-3 top-3 rounded-lg bg-black/40 px-2 py-1 font-display text-sm text-rice/90 backdrop-blur-sm">
                     {item.number}
                   </span>

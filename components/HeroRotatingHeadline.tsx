@@ -99,7 +99,7 @@ export function HeroRotatingHeadline() {
           </AnimatePresence>
         </span>
       </h1>
-      <p className="mt-4 text-xs tracking-wide text-ink/60 md:text-[13px]">
+      <p className="mt-2 text-[11px] tracking-wide text-ink/60 md:text-xs">
         <AnimatePresence mode="wait" initial={false}>
           <motion.span
             key={current.id}
