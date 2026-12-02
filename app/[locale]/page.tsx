@@ -64,8 +64,14 @@ export default async function HomePage({
 
       <StatRow />
 
-      <CinematicBand src={visuals.canyon} alt="Canyon at dusk">
-        <p className="font-display max-w-2xl text-2xl font-normal tracking-tight text-rice md:text-4xl">
+      <CinematicBand
+        src={visuals.communityBand}
+        alt="Students and professionals across Assam learning with phones and laptops"
+        heightClass="h-[min(48vw,520px)] sm:h-[min(40vw,480px)]"
+        imageClassName="object-cover object-[58%_center] sm:object-[54%_center]"
+        scrim="community"
+      >
+        <p className="font-display max-w-xl text-left text-2xl font-normal tracking-tight text-rice md:max-w-2xl md:text-4xl">
           The way people study and work is changing. Most lessons are still only in English.
         </p>
       </CinematicBand>
