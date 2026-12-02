@@ -10,7 +10,19 @@
       "as": "Understand hard lessons in simple Assamese, revise faster before exams, and learn to use AI honestly for homework."
     },
     "cta": { "en": "See this path", "as": "See this path" },
-    "highlight": true
+    "highlight": true,
+    "steps": {
+      "en": [
+        "Ask ChatGPT to explain today's hardest lesson \"like I'm 12, in Assamese\"",
+        "Turn one chapter into 10 quiz questions and test yourself",
+        "Read our guide on using AI honestly for homework"
+      ],
+      "as": [
+        "Ask ChatGPT to explain today's hardest lesson \"like I'm 12, in Assamese\"",
+        "Turn one chapter into 10 quiz questions and test yourself",
+        "Read our guide on using AI honestly for homework"
+      ]
+    }
   },
   {
     "id": "professional",
@@ -23,7 +35,19 @@
       "as": "Write emails and reports in minutes, make presentations, handle Excel, and keep your skills current as AI changes your workplace."
     },
     "cta": { "en": "See this path", "as": "See this path" },
-    "highlight": false
+    "highlight": false,
+    "steps": {
+      "en": [
+        "Let AI draft your next office email, then edit it",
+        "Paste a long document and ask for a 5-point summary",
+        "Try the Office prompt pack for one week"
+      ],
+      "as": [
+        "Let AI draft your next office email, then edit it",
+        "Paste a long document and ask for a 5-point summary",
+        "Try the Office prompt pack for one week"
+      ]
+    }
   },
   {
     "id": "small-business",
@@ -36,7 +60,19 @@
       "as": "Sales prompts, WhatsApp templates, and marketing AI tools for shops and local business in Assam."
     },
     "cta": { "en": "See this path", "as": "See this path" },
-    "highlight": false
+    "highlight": false,
+    "steps": {
+      "en": [
+        "Draft a friendly WhatsApp reply to a customer question",
+        "Ask AI for three post ideas for your shop this week",
+        "Browse the business prompts and use one for sales or offers"
+      ],
+      "as": [
+        "Draft a friendly WhatsApp reply to a customer question",
+        "Ask AI for three post ideas for your shop this week",
+        "Browse the business prompts and use one for sales or offers"
+      ]
+    }
   },
   {
     "id": "parents",
@@ -49,6 +85,18 @@
       "as": "Safe AI rules, child guidance, and family learning plans you can try on a phone together."
     },
     "cta": { "en": "See this path", "as": "See this path" },
-    "highlight": false
+    "highlight": false,
+    "steps": {
+      "en": [
+        "Set simple family rules for when kids can use AI",
+        "Try one short learning activity together on a phone or tablet",
+        "Read how to check AI answers before trusting them for schoolwork"
+      ],
+      "as": [
+        "Set simple family rules for when kids can use AI",
+        "Try one short learning activity together on a phone or tablet",
+        "Read how to check AI answers before trusting them for schoolwork"
+      ]
+    }
   }
 ]
