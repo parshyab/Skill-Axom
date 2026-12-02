@@ -7,10 +7,12 @@ export const site = {
   careersEmail: process.env.CAREERS_EMAIL ?? "careers@skillaxom.in",
   pressEmail: process.env.PRESS_EMAIL ?? "press@skillaxom.in",
   social: {
-    instagram: process.env.INSTAGRAM_URL ?? "",
+    instagram:
+      process.env.INSTAGRAM_URL ??
+      "https://www.instagram.com/skillassam?jplx=OGhhdDU2eGZiam5i&utm_source=qr",
     youtube: process.env.YOUTUBE_URL ?? "",
     facebook: process.env.FACEBOOK_URL ?? "",
-    instagramHandle: "@skillaxom",
+    instagramHandle: "@skillassam",
   },
   razorpay: {
     aiBasics: process.env.RZP_LINK_AI_BASICS ?? "",

@@ -37,7 +37,7 @@ export default async function DemosPage({ params }: { params: Promise<{ locale: 
         target={site.social.instagram ? "_blank" : undefined}
         rel={site.social.instagram ? "noopener noreferrer" : undefined}
       >
-        Follow @skillaxom for a new demo every week
+        Follow {site.social.instagramHandle} for a new demo every week
       </ButtonLink>
     </div>
   );

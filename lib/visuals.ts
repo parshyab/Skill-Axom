@@ -5,4 +5,5 @@ export const visuals = {
   nightHills: "/images/cinematic-night.svg",
   learning: "/images/cinematic-learning.svg",
   founderPortrait: "/images/parshya-portrait.png",
+  downloadsPdfs: "/images/downloads-pdfs.jpg",
 } as const;

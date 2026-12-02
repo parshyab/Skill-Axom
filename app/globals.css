@@ -81,4 +81,31 @@
   .hero-glow {
     text-shadow: 0 0 80px rgba(255, 255, 255, 0.15);
   }
+
+  .hero-headline-highlight {
+    @apply inline-block rounded-md px-2 py-0.5;
+    background: rgba(210, 140, 145, 0.32);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  .hero-lang-as {
+    font-family: var(--font-noto-bengali), var(--font-onest), sans-serif;
+  }
+
+  .hero-lang-hi {
+    font-family: var(--font-noto-devanagari), var(--font-onest), sans-serif;
+  }
+
+  .hero-lang-ta {
+    font-family: var(--font-noto-tamil), var(--font-onest), sans-serif;
+  }
+
+  .hero-lang-mni {
+    font-family: var(--font-noto-meetei), var(--font-noto-bengali), sans-serif;
+  }
+
+  .hero-lang-gr {
+    font-family: var(--font-onest), var(--font-inter), sans-serif;
+  }
 }

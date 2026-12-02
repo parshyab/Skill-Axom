@@ -1,6 +1,13 @@
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
-import { Noto_Sans_Bengali, Inter, Onest } from "next/font/google";
+import {
+  Inter,
+  Noto_Sans_Bengali,
+  Noto_Sans_Devanagari,
+  Noto_Sans_Meetei_Mayek,
+  Noto_Sans_Tamil,
+  Onest,
+} from "next/font/google";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { Header } from "@/components/Header";
@@ -18,6 +25,21 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "sw
 const notoBengali = Noto_Sans_Bengali({
   subsets: ["bengali"],
   variable: "--font-noto-bengali",
+  display: "swap",
+});
+const notoDevanagari = Noto_Sans_Devanagari({
+  subsets: ["devanagari"],
+  variable: "--font-noto-devanagari",
+  display: "swap",
+});
+const notoTamil = Noto_Sans_Tamil({
+  subsets: ["tamil"],
+  variable: "--font-noto-tamil",
+  display: "swap",
+});
+const notoMeetei = Noto_Sans_Meetei_Mayek({
+  subsets: ["meetei-mayek"],
+  variable: "--font-noto-meetei",
   display: "swap",
 });
 
@@ -40,7 +62,7 @@ export default async function LocaleLayout({
   return (
     <NextIntlClientProvider messages={messages}>
       <div
-        className={`${onest.variable} ${inter.variable} ${notoBengali.variable} locale-${locale} flex min-h-screen flex-col bg-surface text-ink`}
+        className={`${onest.variable} ${inter.variable} ${notoBengali.variable} ${notoDevanagari.variable} ${notoTamil.variable} ${notoMeetei.variable} locale-${locale} flex min-h-screen flex-col bg-surface text-ink`}
         lang={locale === "as" ? "as" : "en"}
       >
         <OrganizationJsonLd />

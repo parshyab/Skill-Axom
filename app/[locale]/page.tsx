@@ -15,7 +15,7 @@ import { FeatureGrid } from "@/components/nouva/FeatureGrid";
 import { Reveal } from "@/components/motion/Reveal";
 import { pageMetadata } from "@/lib/metadata";
 import { visuals } from "@/lib/visuals";
-import { whatsappUrl, type Locale } from "@/lib/site";
+import { site, whatsappUrl, type Locale } from "@/lib/site";
 
 export async function generateMetadata({
   params,
@@ -37,8 +37,7 @@ export default async function HomePage({
   const tNav = await getTranslations({ locale, namespace: "nav" });
 
   const hero = {
-    h1: "AI শিকক, অসমীয়াত। শূন্যৰ পৰা।",
-    subLine: "Learn AI in Assamese. Start from zero.",
+    subLine: "Learn AI in your language. Start from zero.",
     subhead:
       "Simple lessons, ready-to-copy prompts and step-by-step guides for school students and working professionals across the Northeast. No coding. No jargon. Just your phone.",
   };
@@ -46,7 +45,7 @@ export default async function HomePage({
   return (
     <div>
       <Hero
-        h1={hero.h1}
+        animatedHeadline
         subLine={hero.subLine}
         subhead={hero.subhead}
         primaryHref={`/${locale}/start`}
@@ -177,8 +176,8 @@ export default async function HomePage({
         eyebrow="Free downloads"
         title="PDFs you can use today"
         body="Starter guide (PDF) · Prompt cards for students (PDF) · Office prompt pack (PDF)"
-        imageSrc={visuals.founderPortrait}
-        imageAlt="Skill Axom founder portrait"
+        imageSrc={visuals.downloadsPdfs}
+        imageAlt="AI starter guide, student prompt cards, and office prompt pack PDFs"
         reverse
       >
         <ButtonLink href={`/${locale}/downloads`} variant="primary">
@@ -193,9 +192,24 @@ export default async function HomePage({
         imageSrc={visuals.canyon}
         imageAlt="Cinematic landscape"
       >
-        <ButtonLink href={`/${locale}/demos`} variant="ghost">
-          {t("followInstagram")}
-        </ButtonLink>
+        <div className="mt-6 flex flex-col items-start gap-3">
+          <ButtonLink
+            href={site.social.instagram}
+            variant="ghost"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {t("followInstagram")}
+          </ButtonLink>
+          <a
+            href={site.social.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-ink/70 underline-offset-4 transition-colors hover:text-rice hover:underline"
+          >
+            {site.social.instagramHandle} · instagram.com/skillassam
+          </a>
+        </div>
       </FeatureSplit>
 
       <div className="section-pad py-0">
