@@ -2,7 +2,10 @@ import { setRequestLocale } from "next-intl/server";
 import { CourseCard } from "@/components/CourseCard";
 import { PricingTable } from "@/components/PricingTable";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { InnerPage } from "@/components/InnerPage";
+import { CinematicBand } from "@/components/CinematicBand";
 import { Steps } from "@/components/Steps";
+import { visuals } from "@/lib/visuals";
 import { getPlans } from "@/lib/content";
 import { BreadcrumbJsonLd, CourseOffersJsonLd } from "@/lib/json-ld";
 import { pageMetadata } from "@/lib/metadata";
@@ -35,7 +38,7 @@ export default async function CoursesPage({ params }: { params: Promise<{ locale
   const plans = getPlans();
 
   return (
-    <div>
+  <>
       <BreadcrumbJsonLd
         locale={locale}
         items={[
@@ -44,18 +47,18 @@ export default async function CoursesPage({ params }: { params: Promise<{ locale
         ]}
       />
       <CourseOffersJsonLd locale={locale} />
-      <Breadcrumbs
-        locale={locale}
-        items={[{ label: "Home", href: "" }, { label: "Courses" }]}
-      />
-      <h1 className="text-3xl font-bold text-tea">
-        লাইভ ক্লাছ, অসমীয়াত। প্ৰশ্ন সোধক, সেইদিনাই উত্তৰ পাওক। (Live classes in Assamese. Ask
-        questions, get answers on the spot.)
-      </h1>
-      <p className="mt-4 text-lg text-ink/85">
-        Small online batches, taught live by the Skill Axom team. No coding, no laptop needed for the
-        first course: your phone is enough.
-      </p>
+      <div className="mx-auto max-w-6xl px-4">
+        <Breadcrumbs
+          locale={locale}
+          items={[{ label: "Home", href: "" }, { label: "Courses" }]}
+        />
+      </div>
+      <InnerPage
+        title="লাইভ ক্লাছ, অসমীয়াত। প্ৰশ্ন সোধক, সেইদিনাই উত্তৰ পাওক। (Live classes in Assamese. Ask questions, get answers on the spot.)"
+        description="Small online batches, taught live by the Skill Axom team. No coding, no laptop needed for the first course: your phone is enough."
+        image={visuals.canyon}
+        imageAlt="Courses hero"
+      >
 
       <div className="mt-10 space-y-8">
         <CourseCard
@@ -110,7 +113,8 @@ export default async function CoursesPage({ params }: { params: Promise<{ locale
         </div>
       </section>
 
-      <p className="mt-8 rounded-2xl border border-mist bg-white p-5 text-ink/85">
+      <CinematicBand src={visuals.learning} alt="Learning path" heightClass="h-[200px]" />
+      <p className="mt-8 glass-card p-5 text-ink/85">
         <strong>Not sure which one?</strong> Start with AI Basics. If you already use ChatGPT every
         week, go straight to AI at Work. Still unsure?{" "}
         <a href={whatsappUrl(locale)} className="font-semibold text-tea underline">
@@ -118,6 +122,7 @@ export default async function CoursesPage({ params }: { params: Promise<{ locale
         </a>{" "}
         and we&apos;ll tell you honestly.
       </p>
-    </div>
+      </InnerPage>
+  </>
   );
 }

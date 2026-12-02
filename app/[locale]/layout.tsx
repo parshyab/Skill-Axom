@@ -35,12 +35,12 @@ export default async function LocaleLayout({
   return (
     <NextIntlClientProvider messages={messages}>
       <div
-        className={`${inter.variable} ${notoBengali.variable} locale-${locale} min-h-screen flex flex-col`}
+        className={`${inter.variable} ${notoBengali.variable} locale-${locale} flex min-h-screen flex-col bg-surface`}
         lang={locale === "as" ? "as" : "en"}
       >
         <OrganizationJsonLd />
         <Header locale={locale as Locale} />
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">{children}</main>
+        <main className="w-full flex-1 pt-[65px]">{children}</main>
         <Footer locale={locale as Locale} />
         <WhatsAppFloat locale={locale as Locale} />
       </div>

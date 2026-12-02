@@ -1,12 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-tea: #1f5c45;
-  --color-tea-dark: #184a38;
-  --color-muga: #c9a227;
-  --color-rice: #faf7f0;
-  --color-ink: #1a1a1a;
-  --color-mist: #e8e4da;
+  --color-tea: #3ecf9a;
+  --color-tea-dark: #2aa876;
+  --color-muga: #d4a84b;
+  --color-rice: #f5f2ea;
+  --color-ink: #e8edf5;
+  --color-mist: rgba(255, 255, 255, 0.1);
+  --color-surface: #080d14;
+  --color-surface-2: #0f1624;
+  --color-surface-3: #151f30;
+  --color-border: rgba(255, 255, 255, 0.08);
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-assamese: var(--font-noto-bengali), var(--font-inter), sans-serif;
 }
@@ -29,7 +33,7 @@
   }
 
   body {
-    @apply bg-rice text-ink antialiased;
+    @apply bg-surface text-ink antialiased;
     font-size: 17px;
   }
 
@@ -45,5 +49,23 @@
 
   :focus-visible {
     @apply outline-2 outline-offset-2 outline-tea;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-rice via-white to-muga bg-clip-text text-transparent;
+  }
+
+  .glass-card {
+    @apply rounded-2xl border border-border bg-surface-2/80 backdrop-blur-md;
+  }
+
+  .section-pad {
+    @apply mx-auto w-full max-w-6xl px-4 py-16 md:py-24;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.2em] text-tea;
   }
 }

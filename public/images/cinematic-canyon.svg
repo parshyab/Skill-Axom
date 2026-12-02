@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Canyon landscape at dusk">
+  <defs>
+    <linearGradient id="csky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0e1a"/>
+      <stop offset="100%" stop-color="#1e2d4a"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0.5" y1="0.5" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#e8a4b8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#e8a4b8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#csky)"/>
+  <path d="M0 900 L0 400 L280 900 Z" fill="#070b12"/>
+  <path d="M1600 900 L1600 350 L1320 900 Z" fill="#070b12"/>
+  <path d="M200 900 L800 280 L1400 900 Z" fill="#0c121c"/>
+  <ellipse cx="800" cy="520" rx="220" ry="80" fill="url(#mist)"/>
+</svg>

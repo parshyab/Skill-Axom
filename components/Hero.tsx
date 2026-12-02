@@ -1,3 +1,6 @@
+import Image from "next/image";
+import { ChevronDown } from "lucide-react";
+import { visuals } from "@/lib/visuals";
 import { ButtonLink } from "./ui/Button";
 
 export function Hero({
@@ -18,21 +21,39 @@ export function Hero({
   secondaryLabel: string;
 }) {
   return (
-    <section className="relative overflow-hidden rounded-2xl bg-tea px-6 py-12 text-white md:px-10 md:py-16">
-      <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-muga/20" />
-      <div className="pointer-events-none absolute -bottom-20 left-10 h-40 w-40 rounded-full bg-white/10" />
-      <div className="relative max-w-2xl">
-        <h1 className="text-3xl font-bold leading-tight md:text-4xl">{h1}</h1>
-        <p className="mt-3 text-lg italic text-rice/90">{subLine}</p>
-        <p className="mt-4 text-base text-rice/95 md:text-lg">{subhead}</p>
-        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <ButtonLink href={primaryHref} variant="primary">
-            {primaryLabel}
-          </ButtonLink>
-          <ButtonLink href={secondaryHref} variant="ghost" className="text-tea">
-            {secondaryLabel}
-          </ButtonLink>
+    <section className="relative -mx-4 min-h-[88vh] overflow-hidden md:-mx-[max(1rem,calc((100vw-72rem)/2))] md:min-h-[92vh]">
+      <Image
+        src={visuals.hero}
+        alt=""
+        fill
+        priority
+        className="object-cover"
+        sizes="100vw"
+      />
+      <div className="absolute inset-0 bg-gradient-to-b from-surface/90 via-surface/50 to-surface" />
+      <div className="relative z-10 flex min-h-[88vh] flex-col justify-center px-4 pb-16 pt-28 md:min-h-[92vh] md:px-8">
+        <div className="mx-auto w-full max-w-4xl text-center">
+          <p className="text-sm font-medium uppercase tracking-[0.25em] text-tea/90">
+            Skill Axom · Northeast India
+          </p>
+          <h1 className="mt-6 text-4xl font-bold leading-[1.1] tracking-tight text-rice md:text-6xl lg:text-7xl">
+            <span className="text-gradient">{h1}</span>
+          </h1>
+          <p className="mt-4 text-lg italic text-ink/90 md:text-xl">{subLine}</p>
+          <p className="mx-auto mt-6 max-w-2xl text-base text-ink/75 md:text-lg">{subhead}</p>
+          <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
+            <ButtonLink href={primaryHref} variant="primary">
+              {primaryLabel}
+            </ButtonLink>
+            <ButtonLink href={secondaryHref} variant="ghost">
+              {secondaryLabel}
+            </ButtonLink>
+          </div>
         </div>
+        <p className="mt-16 flex items-center justify-center gap-2 text-xs text-ink/50">
+          <ChevronDown className="h-4 w-4" aria-hidden />
+          Scroll to discover
+        </p>
       </div>
     </section>
   );

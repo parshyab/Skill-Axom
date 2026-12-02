@@ -38,7 +38,7 @@ export function ContactClient({ locale }: { locale: Locale }) {
         </li>
       </ul>
 
-      <section className="mt-10 rounded-2xl border border-mist bg-white p-6">
+      <section className="glass-card mt-10 p-6">
         <h2 className="text-xl font-bold text-tea">Workshops</h2>
         <p className="mt-2 text-ink/85">
           Want an AI workshop for your school, college or office? We run sessions in Assamese for

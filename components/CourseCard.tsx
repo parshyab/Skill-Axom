@@ -26,8 +26,8 @@ export function CourseCard({
   buttonLabel: string;
 }) {
   return (
-    <article className="rounded-2xl border border-mist bg-white p-6 md:p-8">
-      <h2 className="text-2xl font-bold text-tea">{title}</h2>
+    <article className="glass-card p-6 md:p-8">
+      <h2 className="text-2xl font-bold text-rice">{title}</h2>
       <p className="mt-2 font-medium text-ink/80">For: {audience}</p>
       <p className="mt-4 font-semibold text-ink">You&apos;ll learn to:</p>
       <ul className="mt-2 list-disc space-y-1 pl-5 text-ink/80">

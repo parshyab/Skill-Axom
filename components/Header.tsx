@@ -16,21 +16,26 @@ export function Header({ locale }: { locale: Locale }) {
   const t = useTranslations("nav");
   const [open, setOpen] = useState(false);
 
+  const flatLinks = [
+    { href: "/start", key: "startHere" as const },
+    { href: "/courses", key: "courses" as const },
+    { href: "/prompts", key: "prompts" as const },
+    { href: "/tools", key: "tools" as const },
+    { href: "/faq", key: "faq" as const },
+  ];
+
   return (
-    <header className="sticky top-0 z-50 border-b border-mist bg-rice/95 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
-        <Link href={`/${locale}`} className="flex items-center gap-2 font-bold text-tea">
-          <Image src="/logo.png" alt="Skill Axom" width={36} height={36} className="rounded-lg" />
+    <header className="fixed top-0 z-50 w-full border-b border-border bg-surface/80 backdrop-blur-xl">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-4">
+        <Link href={`/${locale}`} className="flex items-center gap-2 font-semibold text-rice">
+          <Image src="/logo.png" alt="Skill Axom" width={32} height={32} className="rounded-md" />
           <span>Skill Axom</span>
         </Link>
         <div className="flex items-center gap-2 md:hidden">
           <LanguageSwitch />
-          <ButtonLink href={`/${locale}/start`} className="px-3 py-2 text-sm">
-            {t("startHere")}
-          </ButtonLink>
           <button
             type="button"
-            className="rounded-lg border border-mist p-2"
+            className="rounded-full border border-border p-2 text-rice"
             aria-expanded={open}
             aria-controls="mobile-nav"
             onClick={() => setOpen((v) => !v)}
@@ -39,46 +44,37 @@ export function Header({ locale }: { locale: Locale }) {
             <span className="sr-only">Menu</span>
           </button>
         </div>
-        <nav className="hidden items-center gap-6 md:flex" aria-label="Main">
-          {groupKeys.map((group) => (
-            <div key={group} className="group relative">
-              <span className="cursor-default text-sm font-semibold text-tea">
-                {t(group)}
-              </span>
-              <div className="invisible absolute left-0 top-full z-10 min-w-[12rem] rounded-xl border border-mist bg-white p-2 opacity-0 shadow-lg transition-opacity group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-                {navGroups[group].map((item) => (
-                  <Link
-                    key={item.href}
-                    href={`/${locale}${item.href}`}
-                    className="block rounded-lg px-3 py-2 text-sm text-ink hover:bg-rice"
-                  >
-                    {t(item.key)}
-                  </Link>
-                ))}
-              </div>
-            </div>
+        <nav className="hidden items-center gap-8 md:flex" aria-label="Main">
+          {flatLinks.map((item) => (
+            <Link
+              key={item.href}
+              href={`/${locale}${item.href}`}
+              className="text-sm text-ink/80 transition-colors hover:text-rice"
+            >
+              {t(item.key)}
+            </Link>
           ))}
           <LanguageSwitch />
-          <ButtonLink href={`/${locale}/start`}>{t("startHere")}</ButtonLink>
+          <ButtonLink href={`/${locale}/start`} className="px-5 py-2.5 text-sm">
+            {t("startHere")}
+          </ButtonLink>
         </nav>
       </div>
       {open ? (
         <nav
           id="mobile-nav"
-          className="fixed inset-0 top-[57px] z-40 overflow-y-auto bg-rice px-4 py-6 md:hidden"
+          className="fixed inset-0 top-[65px] z-40 overflow-y-auto bg-surface px-4 py-6 md:hidden"
           aria-label="Mobile"
         >
           {groupKeys.map((group) => (
-            <div key={group} className="mb-6">
-              <p className="text-sm font-bold uppercase tracking-wide text-tea/70">
-                {t(group)}
-              </p>
-              <ul className="mt-2 space-y-1">
+            <div key={group} className="mb-8">
+              <p className="eyebrow">{t(group)}</p>
+              <ul className="mt-3 space-y-2">
                 {navGroups[group].map((item) => (
                   <li key={item.href}>
                     <Link
                       href={`/${locale}${item.href}`}
-                      className="block rounded-lg px-2 py-2 text-lg font-medium text-ink"
+                      className="block py-2 text-lg text-rice"
                       onClick={() => setOpen(false)}
                     >
                       {t(item.key)}
@@ -88,6 +84,9 @@ export function Header({ locale }: { locale: Locale }) {
               </ul>
             </div>
           ))}
+          <ButtonLink href={`/${locale}/start`} className="w-full">
+            {t("startHere")}
+          </ButtonLink>
         </nav>
       ) : null}
     </header>
