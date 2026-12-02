@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import Link from "next/link";
 import { Hero } from "@/components/Hero";
+import { HeroStoryVideo } from "@/components/hero-story/HeroStoryVideo";
 import { PromptCard } from "@/components/PromptCard";
 import { PathCards } from "@/components/PathCards";
 import { Steps } from "@/components/Steps";
@@ -53,6 +54,8 @@ export default async function HomePage({
         secondaryHref={`/${locale}/demos`}
         secondaryLabel={t("watchLesson")}
       />
+
+      <HeroStoryVideo />
 
       <Reveal>
         <section className="border-b border-border py-4 text-center">
