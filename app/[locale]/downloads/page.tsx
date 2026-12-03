@@ -1,7 +1,6 @@
-import Image from "next/image";
 import { setRequestLocale } from "next-intl/server";
 import { DownloadCard } from "@/components/DownloadCard";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageFrame } from "@/components/PageFrame";
 import { getDownloads, t } from "@/lib/content";
 import { BreadcrumbJsonLd } from "@/lib/json-ld";
 import { pageMetadata } from "@/lib/metadata";
@@ -19,7 +18,7 @@ export default async function DownloadsPage({ params }: { params: Promise<{ loca
   const items = getDownloads();
 
   return (
-    <div>
+    <>
       <BreadcrumbJsonLd
         locale={locale}
         items={[
@@ -27,35 +26,40 @@ export default async function DownloadsPage({ params }: { params: Promise<{ loca
           { name: "Free downloads", path: "/downloads" },
         ]}
       />
-      <Breadcrumbs locale={locale} items={[{ label: "Home", href: "" }, { label: "Free downloads" }]} />
-      <h1 className="text-3xl font-bold text-tea">
-        বিনামূলীয়া, এতিয়াই ডাউনলোড কৰক। (Free. Download now.)
-      </h1>
-      <div className="relative mt-8 aspect-[4/3] w-full max-w-3xl overflow-hidden rounded-[20px] border border-border">
-        <Image
-          src={visuals.downloadsPdfs}
-          alt="AI starter guide, student prompt cards, and office prompt pack PDFs"
-          fill
-          className="object-cover"
-          sizes="(max-width: 768px) 100vw, 672px"
-          priority
-        />
-      </div>
-      <div className="mt-8 grid gap-4 md:grid-cols-2">
-        {items.map((item) => (
-          <DownloadCard
-            key={item.id}
-            locale={locale}
-            title={t(item.title, locale)}
-            description={t(item.description, locale)}
-            file={item.file}
-          />
-        ))}
-      </div>
-      <p className="mt-8 text-sm text-ink/80">
-        Enter your name and WhatsApp number and we&apos;ll send it there. No spam, one useful message
-        a week.
-      </p>
-    </div>
+      <PageFrame
+        locale={locale}
+        title={
+          locale === "as"
+            ? "বিনামূলীয়া, এতিয়াই ডাউনলোড কৰক।"
+            : "Free guides. Download now."
+        }
+        description={
+          locale === "as"
+            ? "AI শিকিবলৈ আৰম্ভ কৰিবলৈ PDF গাইড, prompt কাৰ্ড আৰু safety চেকলিষ্ট।"
+            : "PDF guides, prompt packs and a safety checklist to start learning AI on your phone."
+        }
+        image={visuals.downloadsPdfs}
+        imageAlt="Flat-lay of Skill Axom PDF guides and prompt packs"
+        breadcrumbs={[{ label: "Home", href: "" }, { label: "Free downloads" }]}
+      >
+        <div className="grid gap-4 sm:grid-cols-2 lg:gap-5">
+          {items.map((item) => (
+            <DownloadCard
+              key={item.id}
+              id={item.id}
+              locale={locale}
+              title={t(item.title, locale)}
+              description={t(item.description, locale)}
+              file={item.file}
+            />
+          ))}
+        </div>
+        <p className="mt-10 max-w-2xl rounded-[16px] border border-border bg-surface-2/60 px-5 py-4 text-sm leading-relaxed text-ink">
+          {locale === "as"
+            ? "ডাউনলোডৰ বাবে নাম আৰু WhatsApp নম্বৰ দিয়ক। স্পাম নকৰোঁ — সপ্তাহত এবাৰ উপযোগী মেচেজ।"
+            : "Enter your name and WhatsApp to unlock the PDF. No spam — at most one useful message a week."}
+        </p>
+      </PageFrame>
+    </>
   );
 }

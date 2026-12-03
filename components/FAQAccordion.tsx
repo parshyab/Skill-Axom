@@ -33,7 +33,7 @@ export function FAQAccordion({
               >
                 {item.question}
                 <ChevronDown
-                  className={`h-5 w-5 shrink-0 text-tea transition-transform ${isOpen ? "rotate-180" : ""}`}
+                  className={`icon-inline h-5 w-5 text-tea transition-transform ${isOpen ? "rotate-180" : ""}`}
                   aria-hidden
                 />
               </button>

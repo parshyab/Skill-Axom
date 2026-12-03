@@ -6,6 +6,7 @@ import { trackEvent } from "@/lib/analytics";
 import { whatsappUrl, type Locale } from "@/lib/site";
 import { Button } from "./ui/Button";
 import { ButtonLink } from "./ui/Button";
+import { FormFieldWrap, FormInput, FormLabel, FormSelect } from "./ui/FormFields";
 
 const interests = [
   "AI Basics",
@@ -77,53 +78,41 @@ export function LeadForm({
   return (
     <form onSubmit={onSubmit} className="space-y-4">
       <label className="block">
-        <span className="text-sm font-medium text-rice/90">{t("name")}</span>
-        <input
-          name="name"
-          required
-          autoComplete="name"
-          className="mt-1 w-full rounded-xl border border-border bg-white/5 px-3 py-2.5 text-rice"
-        />
+        <FormLabel>{t("name")}</FormLabel>
+        <FormFieldWrap>
+          <FormInput name="name" required autoComplete="name" />
+        </FormFieldWrap>
       </label>
       <label className="block">
-        <span className="text-sm font-medium text-rice/90">{t("whatsapp")}</span>
-        <input
-          name="whatsapp"
-          required
-          type="tel"
-          autoComplete="tel"
-          className="mt-1 w-full rounded-xl border border-border bg-white/5 px-3 py-2.5 text-rice"
-        />
+        <FormLabel>{t("whatsapp")}</FormLabel>
+        <FormFieldWrap>
+          <FormInput name="whatsapp" required type="tel" autoComplete="tel" />
+        </FormFieldWrap>
       </label>
       <label className="block">
-        <span className="text-sm font-medium text-rice/90">{t("email")}</span>
-        <input
-          name="email"
-          type="email"
-          autoComplete="email"
-          className="mt-1 w-full rounded-xl border border-border bg-white/5 px-3 py-2.5 text-rice"
-        />
+        <FormLabel>{t("email")}</FormLabel>
+        <FormFieldWrap>
+          <FormInput name="email" type="email" autoComplete="email" />
+        </FormFieldWrap>
       </label>
       <label className="block">
-        <span className="text-sm font-medium text-rice/90">{t("interest")}</span>
-        <select
-          name="interest"
-          defaultValue={defaultInterest}
-          className="mt-1 w-full rounded-xl border border-border bg-white/5 px-3 py-2.5 text-rice"
-        >
-          {interests.map((value) => (
-            <option key={value} value={value}>
-              {value}
-            </option>
-          ))}
-        </select>
+        <FormLabel>{t("interest")}</FormLabel>
+        <FormFieldWrap>
+          <FormSelect name="interest" defaultValue={defaultInterest}>
+            {interests.map((value) => (
+              <option key={value} value={value}>
+                {value}
+              </option>
+            ))}
+          </FormSelect>
+        </FormFieldWrap>
       </label>
       <label className="sr-only" aria-hidden>
         {t("honeypot")}
         <input name="website" tabIndex={-1} autoComplete="off" />
       </label>
       {status === "error" ? (
-        <p className="text-sm text-red-700">Something went wrong. Try WhatsApp instead.</p>
+        <p className="text-sm text-red-400">Something went wrong. Try WhatsApp instead.</p>
       ) : null}
       <Button type="submit" disabled={status === "loading"} className="w-full sm:w-auto">
         {t("submit")}
