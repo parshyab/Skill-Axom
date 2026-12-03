@@ -14,7 +14,7 @@ export function WhatsAppFloat({ locale }: { locale: Locale }) {
       target="_blank"
       rel="noopener noreferrer"
     >
-      <MessageCircle className="h-5 w-5" aria-hidden />
+      <MessageCircle className="icon-inline h-5 w-5" aria-hidden />
       <span className="hidden sm:inline">WhatsApp</span>
     </a>
   );

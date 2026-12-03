@@ -14,7 +14,7 @@ export function Breadcrumbs({
       <ol className="flex flex-wrap items-center gap-1">
         {items.map((item, index) => (
           <li key={item.label} className="flex items-center gap-1">
-            {index > 0 && <ChevronRight className="h-4 w-4" aria-hidden />}
+            {index > 0 && <ChevronRight className="icon-inline h-4 w-4 text-ink/50" aria-hidden />}
             {item.href ? (
               <Link href={`/${locale}${item.href}`} className="hover:text-rice">
                 {item.label}
