@@ -17,7 +17,7 @@ export async function Footer({ locale }: { locale: Locale }) {
     <footer className="border-t border-border">
       <CinematicBand src={visuals.hero} alt="Horizon at dusk" heightClass="h-[min(60vw,480px)]">
         <div className="mx-auto max-w-lg text-center">
-          <h2 className="font-display text-3xl font-normal tracking-tight text-rice md:text-5xl">
+          <h2 className="text-balance font-display text-2xl font-normal tracking-tight text-rice sm:text-3xl md:text-5xl">
             The work doesn&apos;t stop. Neither does learning.
           </h2>
           <p className="mt-3 text-sm text-ink/80">
@@ -28,7 +28,7 @@ export async function Footer({ locale }: { locale: Locale }) {
           </ButtonLink>
         </div>
       </CinematicBand>
-      <div className="bg-surface px-5 py-14 md:px-8">
+      <div className="bg-surface px-4 py-12 sm:px-5 sm:py-14 md:px-8">
         <div className="mx-auto flex max-w-[1120px] flex-col gap-10 md:flex-row md:justify-between">
           <div>
             <p className="font-display text-lg text-rice">Skill Axom</p>
@@ -53,8 +53,8 @@ export async function Footer({ locale }: { locale: Locale }) {
             ))}
           </div>
         </div>
-        <div className="mx-auto mt-12 flex max-w-[1120px] flex-col gap-4 border-t border-border pt-8 text-[13px] text-ink/60 md:flex-row md:items-center md:justify-between">
-          <div className="flex flex-wrap gap-4">
+        <div className="mx-auto mt-12 flex max-w-[1120px] min-w-0 flex-col gap-6 border-t border-border pt-8 text-[13px] text-ink/60 lg:flex-row lg:items-start lg:justify-between">
+          <div className="flex flex-wrap gap-x-4 gap-y-2">
             <Link href={`/${locale}/privacy`}>{t("privacy")}</Link>
             <Link href={`/${locale}/terms`}>{t("terms")}</Link>
             <Link href="/sitemap.xml">{t("sitemap")}</Link>
@@ -80,14 +80,14 @@ export async function Footer({ locale }: { locale: Locale }) {
               </a>
             ) : null}
           </div>
-          <div>
+          <div className="break-anywhere min-w-0">
             <p>
-              <Mail className="mr-1 inline h-4 w-4" aria-hidden />
+              <Mail className="mr-1 inline h-4 w-4 shrink-0" aria-hidden />
               <a href={`mailto:${site.contactEmail}`} className="hover:text-rice">
                 {site.contactEmail}
               </a>
             </p>
-            <p>
+            <p className="mt-1">
               <a href={whatsappUrl(locale)} className="hover:text-rice">
                 {tf("whatsapp")}
               </a>

@@ -1,6 +1,7 @@
 import { setRequestLocale } from "next-intl/server";
 import { DemoGrid } from "@/components/DemoGrid";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageShell } from "@/components/PageShell";
 import { ButtonLink } from "@/components/ui/Button";
 import { getDemos } from "@/lib/content";
 import { BreadcrumbJsonLd, DemoVideosJsonLd } from "@/lib/json-ld";
@@ -16,7 +17,7 @@ export default async function DemosPage({ params }: { params: Promise<{ locale: 
   const { locale } = await params;
   setRequestLocale(locale);
   return (
-    <div>
+    <PageShell>
       <BreadcrumbJsonLd
         locale={locale}
         items={[
@@ -26,20 +27,22 @@ export default async function DemosPage({ params }: { params: Promise<{ locale: 
       />
       <DemoVideosJsonLd locale={locale} />
       <Breadcrumbs locale={locale} items={[{ label: "Home", href: "" }, { label: "Demos" }]} />
-      <h1 className="text-3xl font-bold text-tea">নিজৰ চকুৰে চাওক। (See it for yourself.)</h1>
-      <p className="mt-4 text-lg text-ink/85">
+      <h1 className="page-title text-tea">নিজৰ চকুৰে চাওক। (See it for yourself.)</h1>
+      <p className="prose-width mt-4">
         One-minute videos of AI doing real tasks, start to finish, on a phone.
       </p>
-      <DemoGrid locale={locale} demos={getDemos()} />
+      <div className="mt-8 min-w-0">
+        <DemoGrid locale={locale} demos={getDemos()} />
+      </div>
       <ButtonLink
         href={site.social.instagram || `/${locale}/demos`}
-        className="mt-8"
+        className="mt-8 w-full sm:w-auto"
         variant="ghost"
         target={site.social.instagram ? "_blank" : undefined}
         rel={site.social.instagram ? "noopener noreferrer" : undefined}
       >
         Follow {site.social.instagramHandle} for a new demo every week
       </ButtonLink>
-    </div>
+    </PageShell>
   );
 }

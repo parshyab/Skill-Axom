@@ -1,6 +1,7 @@
 import { setRequestLocale } from "next-intl/server";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageShell } from "@/components/PageShell";
 import { getFaqs, t } from "@/lib/content";
 import { BreadcrumbJsonLd, FAQJsonLd } from "@/lib/json-ld";
 import { pageMetadata } from "@/lib/metadata";
@@ -20,7 +21,7 @@ export default async function FAQPage({ params }: { params: Promise<{ locale: Lo
   }));
 
   return (
-    <div>
+    <PageShell>
       <FAQJsonLd locale={locale} />
       <BreadcrumbJsonLd
         locale={locale}
@@ -30,10 +31,10 @@ export default async function FAQPage({ params }: { params: Promise<{ locale: Lo
         ]}
       />
       <Breadcrumbs locale={locale} items={[{ label: "Home", href: "" }, { label: "FAQ" }]} />
-      <h1 className="text-3xl font-bold text-tea">সঘনাই সোধা প্ৰশ্ন (Frequently asked questions)</h1>
-      <div className="mt-8">
+      <h1 className="page-title text-tea">সঘনাই সোধা প্ৰশ্ন (Frequently asked questions)</h1>
+      <div className="mt-8 min-w-0">
         <FAQAccordion items={items} />
       </div>
-    </div>
+    </PageShell>
   );
 }

@@ -190,7 +190,7 @@ export function FounderSpotlight({ locale: _locale }: { locale: Locale }) {
               whileInView="visible"
               viewport={{ once: true, margin: "-60px" }}
               variants={reduce ? undefined : contentVariants}
-              className="mt-8 grid grid-cols-3 gap-3 border-t border-white/10 pt-8 sm:gap-4 md:gap-6"
+              className="mt-8 grid grid-cols-1 gap-4 border-t border-white/10 pt-8 min-[400px]:grid-cols-3 sm:gap-4 md:gap-6"
             >
               {stats.map((stat, i) => (
                 <motion.div
