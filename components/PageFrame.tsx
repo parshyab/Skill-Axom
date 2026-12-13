@@ -23,7 +23,7 @@ export function PageFrame({
   children: React.ReactNode;
 }) {
   return (
-    <div className="mx-auto max-w-[1120px] px-5 pb-16 pt-24 md:px-8 md:pt-28">
+    <div className="page-shell mx-auto w-full min-w-0 max-w-[1120px] px-4 pb-16 pt-[calc(4.75rem+env(safe-area-inset-top,0px))] sm:px-5 md:px-8 md:pb-20 md:pt-28">
       <Breadcrumbs locale={locale} items={breadcrumbs} />
       {compact ? (
         <header className="mb-6 md:mb-8">

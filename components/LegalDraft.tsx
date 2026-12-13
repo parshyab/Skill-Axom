@@ -1,4 +1,5 @@
 import { Breadcrumbs } from "./Breadcrumbs";
+import { PageShell } from "./PageShell";
 import { BreadcrumbJsonLd } from "@/lib/json-ld";
 import type { Locale } from "@/lib/site";
 
@@ -25,7 +26,7 @@ export function LegalDraft({
   headings: string[];
 }) {
   return (
-    <div>
+    <PageShell>
       <BreadcrumbJsonLd
         locale={locale}
         items={[
@@ -34,19 +35,19 @@ export function LegalDraft({
         ]}
       />
       <Breadcrumbs locale={locale} items={[{ label: "Home", href: "" }, { label: breadcrumb }]} />
-      <h1 className="text-3xl font-bold text-tea">{title}</h1>
+      <h1 className="page-title text-tea">{title}</h1>
       <p className="mt-4 rounded-xl border border-muga bg-muga/20 px-4 py-3 text-sm font-semibold text-ink">
         Draft – pending legal review
       </p>
-      <ul className="mt-8 space-y-6">
+      <ul className="prose-width mt-8 max-w-none space-y-6">
         {headings.map((heading) => (
           <li key={heading}>
-            <h2 className="text-xl font-semibold text-tea">{heading}</h2>
+            <h2 className="text-balance text-lg font-semibold text-tea sm:text-xl">{heading}</h2>
             <p className="mt-2 text-ink/70">Pending legal review.</p>
           </li>
         ))}
       </ul>
-    </div>
+    </PageShell>
   );
 }
 

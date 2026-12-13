@@ -69,13 +69,13 @@ export default async function LocaleLayout({
   return (
     <NextIntlClientProvider messages={messages}>
       <div
-        className={`${onest.variable} ${inter.variable} ${poppins.variable} ${notoBengali.variable} ${notoDevanagari.variable} ${notoTamil.variable} ${notoMeetei.variable} locale-${locale} flex min-h-screen flex-col bg-surface text-ink`}
+        className={`${onest.variable} ${inter.variable} ${poppins.variable} ${notoBengali.variable} ${notoDevanagari.variable} ${notoTamil.variable} ${notoMeetei.variable} locale-${locale} flex min-h-screen min-w-0 flex-col overflow-x-clip bg-surface text-ink`}
         lang={locale === "as" ? "as" : "en"}
       >
         <OrganizationJsonLd />
         <WebSiteJsonLd />
         <Header locale={locale as Locale} />
-        <main className="w-full flex-1">{children}</main>
+        <main className="w-full min-w-0 flex-1 overflow-x-clip">{children}</main>
         <Footer locale={locale as Locale} />
         <WhatsAppFloat locale={locale as Locale} />
       </div>

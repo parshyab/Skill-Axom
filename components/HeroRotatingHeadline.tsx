@@ -69,7 +69,7 @@ export function HeroRotatingHeadline({ align = "center" }: { align?: "center" | 
     <div
       className={`max-w-4xl ${responsive ? "mx-auto w-full lg:mx-0" : "mx-auto"}`}
     >
-      <h1 className="hero-glow font-display text-[2.5rem] font-normal leading-[1.12] tracking-[-0.04em] text-rice sm:text-5xl md:text-6xl lg:text-[4.25rem]">
+      <h1 className="hero-glow text-balance font-display text-[clamp(1.85rem,6vw+0.5rem,4.25rem)] font-normal leading-[1.12] tracking-[-0.04em] text-rice">
         <span
           className={`flex flex-col gap-2 sm:gap-3 ${responsive ? "items-center lg:items-start" : "items-center"}`}
           aria-live="polite"
@@ -85,7 +85,7 @@ export function HeroRotatingHeadline({ align = "center" }: { align?: "center" | 
                 animate={reduce ? undefined : { opacity: 1, y: 0, filter: "blur(0px)" }}
                 exit={reduce ? undefined : { opacity: 0, y: -12, filter: "blur(4px)" }}
                 transition={{ duration: 0.5, ease }}
-                className={`hero-headline-highlight ${current.fontClass}`}
+                className={`hero-headline-highlight break-anywhere ${current.fontClass}`}
                 lang={current.id}
               >
                 {current.line1}
